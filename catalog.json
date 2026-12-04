@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-11-21T20:38:59Z",
+  "generated_at": "2026-12-04T02:20:12.979007+00:00",
   "apps": [
     {
       "id": "com.voltpulse.battery",
@@ -394,6 +394,26 @@
       "changelog": "• Téléchargement direct et mise à jour de l'ACN Store depuis l'application elle-même\n• Réinstallation et forçage de mise à jour accessibles à tout moment\n• Nouvel onglet Retours & Bugs connecté au backend Hors-Piste",
       "featured": false,
       "updated_at": "2026-11-08"
+    },
+    {
+      "id": "com.acnesia.storystudio",
+      "name": "Story Studio",
+      "developer": "ACN Development",
+      "category": "Photo",
+      "tagline": "Créez vos stories photo hors ligne",
+      "description": "Composez vos stories avec des modèles, filtres et textes. Export JPEG et PNG sans publicité, compte ni filigrane.",
+      "version_name": "0.1.1",
+      "version_code": 2,
+      "min_sdk": 26,
+      "size_bytes": 12467390,
+      "sha256": "e9b0995f4ffd20f1368858d5858dfcd1c399f537b4fc52ef17a4970fc3b6250d",
+      "download_url": "https://github.com/acnesia/acn-store/releases/download/com.acnesia.storystudio-v0.1.1/Story-Studio-0.1.1.apk",
+      "asset_name": "Story-Studio-0.1.1.apk",
+      "icon_url": null,
+      "screenshots": [],
+      "changelog": "Correctifs de stabilité, import photo simple et multiple, tests de lancement.",
+      "featured": false,
+      "updated_at": "2026-12-04"
     }
   ]
 }

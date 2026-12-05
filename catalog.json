@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-05T02:36:18.703997+00:00",
+  "generated_at": "2026-12-05T02:55:19.622835+00:00",
   "apps": [
     {
       "id": "com.voltpulse.battery",
@@ -420,22 +420,23 @@
       "name": "Gaming Studio",
       "developer": "ACN Development",
       "category": "Jeux",
-      "tagline": "Toute ta collection de jeux au même endroit",
-      "description": "Bibliothèque personnelle, plateformes, progression, heures de jeu saisies manuellement, liste d'envies et statistiques. Version de test hors ligne, sans compte ni publicité.",
-      "version_name": "0.1.0",
-      "version_code": 1,
+      "tagline": "Ton univers gaming, toutes tes plateformes",
+      "description": "Nouvelle interface moderne, catalogue local de 185 jeux, recherche Steam facultative, jaquettes en ligne, bibliothèque en grille ou liste, fiches détaillées, notes, progression, heures, liste d'envies, statistiques et export/import JSON. Sans compte ni publicité.",
+      "version_name": "0.2.0",
+      "version_code": 2,
       "min_sdk": 24,
-      "size_bytes": 17988,
-      "sha256": "4e9de92b3a5ae6411e7403d2f0626787e2fef9fd81d45fd4724c6a7c979a65f2",
-      "download_url": "https://github.com/acnesia/acn-store/releases/download/com.acnesia.gamingstudio-v0.1.0/Gaming-Studio-0.1.0.apk",
-      "asset_name": "Gaming-Studio-0.1.0.apk",
+      "size_bytes": 27798,
+      "sha256": "9bd33c7d5b5b3fd7478761637bfa1b2595539b3afc02fe71f9c545b541e411c0",
+      "download_url": "https://github.com/acnesia/acn-store/releases/download/com.acnesia.gamingstudio-v0.2.0/Gaming-Studio-0.2.0.apk",
+      "asset_name": "Gaming-Studio-0.2.0.apk",
       "icon_url": "https://raw.githubusercontent.com/acnesia/acn-store/main/icons/com.acnesia.gamingstudio.png",
       "screenshots": [
-        "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acnesia.gamingstudio_1.png",
-        "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acnesia.gamingstudio_2.png",
-        "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acnesia.gamingstudio_3.png"
+        "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acnesia.gamingstudio_v020_1.png",
+        "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acnesia.gamingstudio_v020_2.png",
+        "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acnesia.gamingstudio_v020_3.png",
+        "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acnesia.gamingstudio_v020_4.png"
       ],
-      "changelog": "Première version de test : bibliothèque, filtres par plateforme, suivi de progression, heures, envies et statistiques. APK debug ; mise à jour future avec une autre clé pouvant nécessiter une réinstallation.",
+      "changelog": "Refonte complète : 185 jeux sélectionnables, recherche Steam, jaquettes, grille/liste, filtres, fiches, statistiques, sauvegardes JSON. APK de test : une différence de signature avec la version précédente peut nécessiter une réinstallation.",
       "featured": false,
       "updated_at": "2026-12-05"
     }

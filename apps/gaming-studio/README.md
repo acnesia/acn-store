@@ -1,4 +1,5 @@
-# Gaming Studio 0.1.0
-Gestionnaire Android de collection de jeux, en français. Android 7+.
-Ajout, édition et suppression de jeux, plateformes, statut, progression et heures saisies manuellement, liste d'envies, recherche et statistiques locales. Pas de compte, réseau, publicité ni API. Les données sont stockées dans SharedPreferences. Aucun import Steam/PSN/Xbox dans cette version.
-Le workflow Gaming Studio construit et vérifie un APK debug et publie la première version de test dans ACN Store, sans écraser l'APK déjà publié. Une clé de signature persistante reste à configurer avant de distribuer des mises à jour ; un changement de signature peut nécessiter une désinstallation et entraîner la perte des données locales.
+# Gaming Studio 0.2.0
+Refonte de la bibliothèque Android, interface WebView embarquée et données locales.
+185 titres intégrés, recherche Steam facultative sans clé (service public non garanti), jaquettes Steam facultatives avec fallback, choix de plateforme indicatif, fiche de jeu, notes, progression et heures manuelles, liste d'envies, filtres, tri et grille/liste, statistiques, import/export JSON.
+Le stockage SharedPreferences de la v0.1.0 est repris si Android autorise la mise à jour. La version de test utilise une signature debug, qui peut être différente : ne pas désinstaller sans accepter la perte des données locales. Aucun compte, publicité, ni synchronisation automatique.
+Le workflow compile, exécute lint, installe l'APK sur émulateur, vérifie le catalogue et la persistance, capture quatre écrans et publie uniquement après succès. Les jaquettes ne sont pas disponibles pour tous les titres, notamment les exclusivités hors Steam. Les recherches en ligne envoient le terme recherché à Steam.

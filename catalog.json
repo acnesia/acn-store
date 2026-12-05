@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-04T02:20:12.979007+00:00",
+  "generated_at": "2026-12-05T02:32:46.885026+00:00",
   "apps": [
     {
       "id": "com.voltpulse.battery",
@@ -414,6 +414,26 @@
       "changelog": "Correctifs de stabilité, import photo simple et multiple, tests de lancement.",
       "featured": false,
       "updated_at": "2026-12-04"
+    },
+    {
+      "id": "com.acnesia.gamingstudio",
+      "name": "Gaming Studio",
+      "developer": "ACN Development",
+      "category": "Jeux",
+      "tagline": "Toute ta collection de jeux au même endroit",
+      "description": "Bibliothèque personnelle, plateformes, progression, heures de jeu saisies manuellement, liste d'envies et statistiques. Version de test hors ligne, sans compte ni publicité.",
+      "version_name": "0.1.0",
+      "version_code": 1,
+      "min_sdk": 24,
+      "size_bytes": 17988,
+      "sha256": "4e9de92b3a5ae6411e7403d2f0626787e2fef9fd81d45fd4724c6a7c979a65f2",
+      "download_url": "https://github.com/acnesia/acn-store/releases/download/com.acnesia.gamingstudio-v0.1.0/Gaming-Studio-0.1.0.apk",
+      "asset_name": "Gaming-Studio-0.1.0.apk",
+      "icon_url": "https://raw.githubusercontent.com/acnesia/acn-store/main/icons/com.acnesia.gamingstudio.png",
+      "screenshots": [],
+      "changelog": "Première version de test : bibliothèque, filtres par plateforme, suivi de progression, heures, envies et statistiques. APK debug ; mise à jour future avec une autre clé pouvant nécessiter une réinstallation.",
+      "featured": false,
+      "updated_at": "2026-12-05"
     }
   ]
 }

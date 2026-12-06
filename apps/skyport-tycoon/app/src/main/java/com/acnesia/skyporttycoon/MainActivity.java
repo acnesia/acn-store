@@ -17,13 +17,12 @@ public class MainActivity extends Activity {
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        getWindow().setStatusBarColor(Color.rgb(241, 247, 245));
-        getWindow().setNavigationBarColor(Color.rgb(241, 247, 245));
-        getWindow().getDecorView().setSystemUiVisibility(
-                View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR | View.SYSTEM_UI_FLAG_LIGHT_NAVIGATION_BAR);
+        getWindow().setStatusBarColor(Color.rgb(8, 25, 35));
+        getWindow().setNavigationBarColor(Color.rgb(8, 25, 35));
+        getWindow().getDecorView().setSystemUiVisibility(0);
 
         web = new WebView(this);
-        web.setBackgroundColor(Color.rgb(241, 247, 245));
+        web.setBackgroundColor(Color.rgb(7, 21, 30));
         setContentView(web);
 
         WebView.setWebContentsDebuggingEnabled(false);

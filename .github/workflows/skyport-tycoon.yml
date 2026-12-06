@@ -32,19 +32,19 @@ jobs:
       - name: Prepare APK and icon
         run: |
           mkdir -p dist
-          cp apps/skyport-tycoon/app/build/outputs/apk/debug/app-debug.apk dist/Skyport-Tycoon-1.0.2.apk
-          "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify dist/Skyport-Tycoon-1.0.2.apk
+          cp apps/skyport-tycoon/app/build/outputs/apk/debug/app-debug.apk dist/Skyport-Tycoon-1.0.3.apk
+          "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify dist/Skyport-Tycoon-1.0.3.apk
           java apps/skyport-tycoon/tools/RenderIcon.java
       - name: Reuse the published APK for store captures
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          TAG=com.acnesia.skyporttycoon-v1.0.2
-          APK=Skyport-Tycoon-1.0.2.apk
+          TAG=com.acnesia.skyporttycoon-v1.0.3
+          APK=Skyport-Tycoon-1.0.3.apk
           if gh release view "$TAG" >/dev/null 2>&1; then
-            mkdir -p /tmp/skyport-existing
-            gh release download "$TAG" --pattern "$APK" --dir /tmp/skyport-existing
-            cp "/tmp/skyport-existing/$APK" "dist/$APK"
+            mkdir -p /tmp/skyport-capture-apk
+            gh release download "$TAG" --pattern "$APK" --dir /tmp/skyport-capture-apk
+            cp "/tmp/skyport-capture-apk/$APK" "dist/$APK"
           fi
       - name: Enable KVM
         run: |
@@ -63,9 +63,9 @@ jobs:
           script: python3 apps/skyport-tycoon/capture_screens.py
       - uses: actions/upload-artifact@v4
         with:
-          name: Skyport-Tycoon-1.0.2
+          name: Skyport-Tycoon-1.0.3
           path: |
-            dist/Skyport-Tycoon-1.0.2.apk
+            dist/Skyport-Tycoon-1.0.3.apk
             icons/com.acnesia.skyporttycoon.png
             screenshots/com.acnesia.skyporttycoon_*.png
       - name: Publish APK and add it to ACN Store
@@ -74,13 +74,14 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          TAG=com.acnesia.skyporttycoon-v1.0.2
-          APK=Skyport-Tycoon-1.0.2.apk
+          TAG=com.acnesia.skyporttycoon-v1.0.3
+          APK=Skyport-Tycoon-1.0.3.apk
           if gh release view "$TAG" >/dev/null 2>&1; then
-            gh release download "$TAG" --pattern "$APK" --dir /tmp/skyport-existing
-            cmp "dist/$APK" "/tmp/skyport-existing/$APK" || { echo "Cette version existe déjà avec un APK différent ; augmentez versionName et versionCode."; exit 1; }
+            mkdir -p /tmp/skyport-publish-compare
+            gh release download "$TAG" --pattern "$APK" --dir /tmp/skyport-publish-compare
+            cmp "dist/$APK" "/tmp/skyport-publish-compare/$APK" || { echo "Cette version existe déjà avec un APK différent ; augmentez versionName et versionCode."; exit 1; }
           else
-            gh release create "$TAG" "dist/$APK" --target "$GITHUB_SHA" --title "Skyport Tycoon 1.0.2" --prerelease --notes "Correction de l’affichage Android ; progression sauvegardée localement."
+            gh release create "$TAG" "dist/$APK" --target "$GITHUB_SHA" --title "Skyport Tycoon 1.0.3" --prerelease --notes "Interface entièrement repensée ; progression enregistrée localement et revenus hors ligne."
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -88,6 +89,6 @@ jobs:
           python3 apps/skyport-tycoon/publish_catalog.py
           git add catalog.json icons/com.acnesia.skyporttycoon.png screenshots/com.acnesia.skyporttycoon_*.png
           if ! git diff --cached --quiet; then
-            git commit -m "Publish Skyport Tycoon 1.0.2 in ACN Store"
+            git commit -m "Publish Skyport Tycoon 1.0.3 in ACN Store"
             git push origin HEAD:main
           fi

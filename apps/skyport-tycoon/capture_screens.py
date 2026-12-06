@@ -4,7 +4,7 @@ import subprocess
 import time
 
 PACKAGE = "com.acnesia.skyporttycoon"
-APK = pathlib.Path("dist/Skyport-Tycoon-1.0.2.apk")
+APK = pathlib.Path("dist/Skyport-Tycoon-1.0.3.apk")
 SCREENS = ["terminal", "routes", "fleet", "research"]
 
 

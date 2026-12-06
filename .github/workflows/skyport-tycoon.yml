@@ -35,6 +35,17 @@ jobs:
           cp apps/skyport-tycoon/app/build/outputs/apk/debug/app-debug.apk dist/Skyport-Tycoon-1.0.2.apk
           "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify dist/Skyport-Tycoon-1.0.2.apk
           java apps/skyport-tycoon/tools/RenderIcon.java
+      - name: Reuse the published APK for store captures
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG=com.acnesia.skyporttycoon-v1.0.2
+          APK=Skyport-Tycoon-1.0.2.apk
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            mkdir -p /tmp/skyport-existing
+            gh release download "$TAG" --pattern "$APK" --dir /tmp/skyport-existing
+            cp "/tmp/skyport-existing/$APK" "dist/$APK"
+          fi
       - name: Enable KVM
         run: |
           echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules

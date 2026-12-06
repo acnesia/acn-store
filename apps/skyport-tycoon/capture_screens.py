@@ -21,7 +21,7 @@ for number, screen in enumerate(SCREENS, start=1):
     )
     time.sleep(3)
     data = adb("exec-out", "screencap", "-p")
-    if not data.startswith(b"\\x89PNG") or len(data) <= 15_000:
+    if not data.startswith(b"\x89PNG") or len(data) <= 15_000:
         raise RuntimeError(
             f"Écran {screen} vide ou incomplet : capture de {len(data)} octets"
         )

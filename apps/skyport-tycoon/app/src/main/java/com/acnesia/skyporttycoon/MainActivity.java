@@ -9,7 +9,10 @@ import android.webkit.WebChromeClient;
 import android.webkit.WebResourceRequest;
 import android.webkit.WebView;
 import android.webkit.WebViewClient;
-import org.json.JSONArray;
+import java.io.ByteArrayOutputStream;
+import java.io.IOException;
+import java.io.InputStream;
+import java.nio.charset.StandardCharsets;
 import org.json.JSONObject;
 
 public class MainActivity extends Activity {
@@ -52,7 +55,24 @@ public class MainActivity extends Activity {
                 }
             }
         });
-        web.loadUrl("file:///android_asset/index.html");
+        web.loadDataWithBaseURL(
+                "https://appassets.androidplatform.net/",
+                readPage(),
+                "text/html",
+                "UTF-8",
+                null);
+    }
+
+    private String readPage() {
+        try (InputStream input = getAssets().open("index.html");
+             ByteArrayOutputStream output = new ByteArrayOutputStream()) {
+            byte[] buffer = new byte[8192];
+            int count;
+            while ((count = input.read(buffer)) != -1) output.write(buffer, 0, count);
+            return new String(output.toByteArray(), StandardCharsets.UTF_8);
+        } catch (IOException error) {
+            return "<!doctype html><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><body style='font:16px system-ui;padding:24px;color:#173337'>Impossible de charger la partie. Relance Skyport Tycoon.</body>";
+        }
     }
 
     private final class GameBridge {

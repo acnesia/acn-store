@@ -4,7 +4,7 @@ import json
 import pathlib
 
 app_id = "com.acnesia.skyporttycoon"
-apk = pathlib.Path("dist/Skyport-Tycoon-1.0.0.apk")
+apk = pathlib.Path("dist/Skyport-Tycoon-1.0.1.apk")
 icon = pathlib.Path("icons") / f"{app_id}.png"
 catalog_path = pathlib.Path("catalog.json")
 catalog = json.loads(catalog_path.read_text(encoding="utf-8"))
@@ -22,16 +22,16 @@ entry = {
     "category": "Jeux",
     "tagline": "Bâtis ton aéroport. Relie le monde.",
     "description": "Développez un aéroport international : agrandissez le terminal, ouvrez de nouvelles portes, achetez des avions et créez des lignes aériennes vers les grandes villes du monde. Améliorez les services, faites grandir votre réputation et suivez la progression de votre compagnie. Revenus hors ligne jusqu’à 8 heures. Sauvegarde locale, sans compte, sans publicité et sans connexion Internet.",
-    "version_name": "1.0.0",
-    "version_code": 1,
+    "version_name": "1.0.1",
+    "version_code": 2,
     "min_sdk": 24,
     "size_bytes": apk.stat().st_size,
     "sha256": hashlib.sha256(apk.read_bytes()).hexdigest(),
-    "download_url": f"https://github.com/acnesia/acn-store/releases/download/{app_id}-v1.0.0/{apk.name}",
+    "download_url": f"https://github.com/acnesia/acn-store/releases/download/{app_id}-v1.0.1/{apk.name}",
     "asset_name": apk.name,
     "icon_url": f"https://raw.githubusercontent.com/acnesia/acn-store/main/icons/{app_id}.png",
     "screenshots": [f"https://raw.githubusercontent.com/acnesia/acn-store/main/{shot.as_posix()}" for shot in shots],
-    "changelog": "Première version : gestion du terminal et de ses services, neuf destinations internationales, flotte d’A320neo, améliorations de recherche, contrats, revenus passifs et sauvegarde locale.",
+    "changelog": "Correction du chargement de l’écran Android. Terminal, neuf destinations, flotte d’A320neo, recherche, contrats, revenus passifs et sauvegarde locale.",
     "featured": False,
     "updated_at": today.date().isoformat(),
 }

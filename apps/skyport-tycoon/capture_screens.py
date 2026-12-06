@@ -17,6 +17,7 @@ for number, screen in enumerate(SCREENS, start=1):
     adb("shell", "am", "force-stop", PACKAGE)
     adb("shell", "am", "start", "-W", "-n", f"{PACKAGE}/.MainActivity",
         "--es", "capture_screen", screen)
+    time.sleep(4)
     deadline = time.monotonic() + 30
     data = b""
     while time.monotonic() < deadline:

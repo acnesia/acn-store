@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-06T08:19:13.604861+00:00",
+  "generated_at": "2026-12-06T08:48:40.247592+00:00",
   "apps": [
     {
       "id": "com.voltpulse.battery",
@@ -447,13 +447,13 @@
       "category": "Jeux",
       "tagline": "Bâtis ton aéroport. Relie le monde.",
       "description": "Développez un aéroport international : agrandissez le terminal, ouvrez de nouvelles portes, achetez des avions et créez des lignes aériennes vers les grandes villes du monde. Améliorez les services, faites grandir votre réputation et suivez la progression de votre compagnie. Revenus hors ligne jusqu’à 8 heures. Sauvegarde locale, sans compte, sans publicité et sans connexion Internet.",
-      "version_name": "1.0.2",
-      "version_code": 3,
+      "version_name": "1.0.3",
+      "version_code": 4,
       "min_sdk": 24,
-      "size_bytes": 27391,
-      "sha256": "039cad4f8cce789387f091c54df9df9ece7266f2e33a082b6e5fe0c680bcaf79",
-      "download_url": "https://github.com/acnesia/acn-store/releases/download/com.acnesia.skyporttycoon-v1.0.2/Skyport-Tycoon-1.0.2.apk",
-      "asset_name": "Skyport-Tycoon-1.0.2.apk",
+      "size_bytes": 28307,
+      "sha256": "d0e0a102f511b088152cb90e9e35450da20c3c799d23e79d0f83cca33017a381",
+      "download_url": "https://github.com/acnesia/acn-store/releases/download/com.acnesia.skyporttycoon-v1.0.3/Skyport-Tycoon-1.0.3.apk",
+      "asset_name": "Skyport-Tycoon-1.0.3.apk",
       "icon_url": "https://raw.githubusercontent.com/acnesia/acn-store/main/icons/com.acnesia.skyporttycoon.png",
       "screenshots": [
         "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acnesia.skyporttycoon_1.png",
@@ -461,7 +461,7 @@
         "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acnesia.skyporttycoon_3.png",
         "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acnesia.skyporttycoon_4.png"
       ],
-      "changelog": "Écran de jeu corrigé. Terminal, neuf destinations, flotte d’A320neo, recherche, contrats, revenus passifs et sauvegarde locale.",
+      "changelog": "Interface repensée, carte interactive du terminal, objectifs plus clairs et navigation simplifiée. Neuf destinations, flotte d’A320neo, recherche, contrats et progression hors ligne.",
       "featured": false,
       "updated_at": "2026-12-06"
     }

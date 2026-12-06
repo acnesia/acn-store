@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-05T02:55:19.622835+00:00",
+  "generated_at": "2026-12-06T08:03:43.299456+00:00",
   "apps": [
     {
       "id": "com.voltpulse.battery",
@@ -439,6 +439,31 @@
       "changelog": "Refonte complète : 185 jeux sélectionnables, recherche Steam, jaquettes, grille/liste, filtres, fiches, statistiques, sauvegardes JSON. APK de test : une différence de signature avec la version précédente peut nécessiter une réinstallation.",
       "featured": false,
       "updated_at": "2026-12-05"
+    },
+    {
+      "id": "com.acnesia.skyporttycoon",
+      "name": "Skyport Tycoon",
+      "developer": "ACN Development",
+      "category": "Jeux",
+      "tagline": "Bâtis ton aéroport. Relie le monde.",
+      "description": "Développez un aéroport international : agrandissez le terminal, ouvrez de nouvelles portes, achetez des avions et créez des lignes aériennes vers les grandes villes du monde. Améliorez les services, faites grandir votre réputation et suivez la progression de votre compagnie. Revenus hors ligne jusqu’à 8 heures. Sauvegarde locale, sans compte, sans publicité et sans connexion Internet.",
+      "version_name": "1.0.0",
+      "version_code": 1,
+      "min_sdk": 24,
+      "size_bytes": 27383,
+      "sha256": "c9dd64176b3c60b677d67fa8ee919f0d4588e803b703ec9e870669133da7c056",
+      "download_url": "https://github.com/acnesia/acn-store/releases/download/com.acnesia.skyporttycoon-v1.0.0/Skyport-Tycoon-1.0.0.apk",
+      "asset_name": "Skyport-Tycoon-1.0.0.apk",
+      "icon_url": "https://raw.githubusercontent.com/acnesia/acn-store/main/icons/com.acnesia.skyporttycoon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acnesia.skyporttycoon_1.png",
+        "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acnesia.skyporttycoon_2.png",
+        "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acnesia.skyporttycoon_3.png",
+        "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acnesia.skyporttycoon_4.png"
+      ],
+      "changelog": "Première version : gestion du terminal et de ses services, neuf destinations internationales, flotte d’A320neo, améliorations de recherche, contrats, revenus passifs et sauvegarde locale.",
+      "featured": false,
+      "updated_at": "2026-12-06"
     }
   ]
 }

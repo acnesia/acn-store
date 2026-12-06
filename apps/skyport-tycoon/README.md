@@ -1,4 +1,4 @@
-# Skyport Tycoon 1.0.1
+# Skyport Tycoon 1.0.2
 
 Jeu de gestion d'aéroport Android, conçu comme une expérience de tycoon idle entièrement hors ligne.
 

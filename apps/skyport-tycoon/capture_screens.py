@@ -3,7 +3,7 @@ import subprocess
 import time
 
 PACKAGE = "com.acnesia.skyporttycoon"
-APK = pathlib.Path("dist/Skyport-Tycoon-1.0.1.apk")
+APK = pathlib.Path("dist/Skyport-Tycoon-1.0.2.apk")
 SCREENS = ["terminal", "routes", "fleet", "research"]
 
 
@@ -17,9 +17,16 @@ for number, screen in enumerate(SCREENS, start=1):
     adb("shell", "am", "force-stop", PACKAGE)
     adb("shell", "am", "start", "-W", "-n", f"{PACKAGE}/.MainActivity",
         "--es", "capture_screen", screen)
-    time.sleep(2)
-    data = adb("exec-out", "screencap", "-p")
-    if not data.startswith(b"\x89PNG"):
-        raise RuntimeError("Android n'a pas renvoyé une capture PNG valide")
+    deadline = time.monotonic() + 30
+    data = b""
+    while time.monotonic() < deadline:
+        time.sleep(1)
+        data = adb("exec-out", "screencap", "-p")
+        if data.startswith(b"\x89PNG") and len(data) > 35_000:
+            break
+    if not data.startswith(b"\x89PNG") or len(data) <= 35_000:
+        raise RuntimeError(
+            f"Écran {screen} vide ou incomplet : capture de {len(data)} octets"
+        )
     path = pathlib.Path("screenshots") / f"com.acnesia.skyporttycoon_{number}.png"
     path.write_bytes(data)

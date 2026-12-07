@@ -1,0 +1,33 @@
+name: Sync SocialVerse release to ACN Store
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "27 * * * *"
+permissions:
+  contents: write
+concurrency:
+  group: socialverse-store-sync
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Import latest stable release metadata and images
+        id: import
+        env:
+          GH_TOKEN: \${{ github.token }}
+        run: python3 tools/sync_socialverse.py
+      - name: Publish catalogue update
+        if: steps.import.outputs.changed == 'true'
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add catalog.json icons/com.acnesia.socialverse.png screenshots/com.acnesia.socialverse_*.png
+          git commit -m "Sync SocialVerse release to ACN Store"
+          git pull --rebase --autostash origin main
+          git push origin HEAD:main

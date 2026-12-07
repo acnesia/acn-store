@@ -19,7 +19,7 @@ jobs:
       - name: Import latest stable release metadata and images
         id: import
         env:
-          GH_TOKEN: \${{ github.token }}
+          GH_TOKEN: ${{ github.token }}
         run: python3 tools/sync_socialverse.py
       - name: Publish catalogue update
         if: steps.import.outputs.changed == 'true'

@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
 """Import the latest signed SocialVerse release into ACN Store's catalog."""
-import hashlib
 import json
 import os
 import pathlib
@@ -86,6 +85,8 @@ def main():
 
     screenshots = []
     icon = assets.get("socialverse-icon.png")
+    if not icon:
+        raise RuntimeError("La release ne contient pas l'icône attendue.")
     icon_url = None
     if icon:
         icon_path = ROOT / "icons" / (APP_ID + ".png")
@@ -98,6 +99,8 @@ def main():
         (asset for asset in release.get("assets", []) if asset["name"].startswith("socialverse-screen-") and asset["name"].endswith(".png")),
         key=lambda asset: asset["name"],
     )
+    if len(screenshot_assets) < 3:
+        raise RuntimeError("Au moins trois captures d'écran sont requises pour la fiche Store.")
     for index, asset in enumerate(screenshot_assets, start=1):
         screenshot_path = ROOT / "screenshots" / f"{APP_ID}_{index}.png"
         screenshot_path.parent.mkdir(parents=True, exist_ok=True)

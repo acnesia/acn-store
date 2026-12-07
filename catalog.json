@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-06T10:10:00.152095+00:00",
+  "generated_at": "2026-12-07T05:10:00+00:00",
   "apps": [
     {
       "id": "com.voltpulse.battery",
@@ -464,6 +464,26 @@
       "changelog": "Interface repensée, carte interactive du terminal, objectifs plus clairs et navigation simplifiée. Neuf destinations, flotte d’A320neo, recherche, contrats et progression hors ligne.",
       "featured": false,
       "updated_at": "2026-12-06"
+    },
+    {
+      "id": "com.acnesia.styleverse",
+      "name": "StyleVerse",
+      "developer": "ACN Development",
+      "category": "Mode",
+      "tagline": "Votre dressing, un styliste personnel et des looks à partager",
+      "description": "Dressing numérique local pour gérer ses vêtements et générer des tenues à partir des pièces réellement possédées. Recommandations hors ligne par moteur de règles ou connexion facultative à différents fournisseurs IA distants. Looks enregistrés, collages PNG, export et sauvegarde/restauration ZIP. Sans compte, publicité, abonnement ni achat intégré. Dans cette version, les caractéristiques des vêtements sont saisies ou corrigées manuellement : reconnaissance visuelle, détourage automatique et IA générative locale ne sont pas inclus.",
+      "version_name": "0.1.0",
+      "version_code": 1000,
+      "min_sdk": 26,
+      "size_bytes": 1623321,
+      "sha256": "6307e2abf1371e9d72d85b56c42e191fead2131f15d92d21b74fdc739180df75",
+      "download_url": "https://github.com/acnesia/styleverse/releases/download/styleverse-v0.1.0/StyleVerse-0.1.0.apk",
+      "asset_name": "StyleVerse-0.1.0.apk",
+      "icon_url": "https://raw.githubusercontent.com/acnesia/acn-store/main/icons/com.acnesia.styleverse.png",
+      "screenshots": [],
+      "changelog": "Première version : dressing local, recommandations par règles et fournisseurs IA configurables, looks enregistrés, collage PNG, sauvegarde/restauration ZIP.",
+      "featured": false,
+      "updated_at": "2026-12-07"
     }
   ]
 }

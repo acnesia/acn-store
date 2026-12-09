@@ -6,10 +6,10 @@ import shutil
 
 APP_ID = "com.acnesia.mesnotes"
 APP_NAME = "Mes Notes"
-VERSION_NAME = "1.0.0"
-VERSION_CODE = 1
+VERSION_NAME = "1.1.0"
+VERSION_CODE = 2
 MIN_SDK = 23
-APK = pathlib.Path("staging/mes-notes/Mes-Notes-1.0.0.apk")
+APK = pathlib.Path("staging/mes-notes/Mes-Notes-1.1.0.apk")
 STAGED_ICON = pathlib.Path("staging/mes-notes/com.acnesia.mesnotes.png")
 ICON = pathlib.Path("icons/com.acnesia.mesnotes.png")
 CATALOG = pathlib.Path("catalog.json")
@@ -23,10 +23,10 @@ entry = {
     "name": APP_NAME,
     "developer": "ACN Development",
     "category": "Productivité",
-    "tagline": "Tes notes, toujours avec toi",
+    "tagline": "Tes idées, en solo ou à plusieurs",
     "description": (
-        "Crée, modifie et supprime des notes simplement. "
-        "Tes notes sont conservées localement sur ton téléphone."
+        "Crée et organise tes notes dans un carnet moderne. "
+        "Connecte-toi pour les partager en lecture seule ou en édition."
     ),
     "version_name": VERSION_NAME,
     "version_code": VERSION_CODE,
@@ -43,7 +43,7 @@ entry = {
         "icons/{}.png".format(APP_ID)
     ),
     "screenshots": [],
-    "changelog": "Première version : création, modification et suppression de notes.",
+    "changelog": "Nouvelle interface, nouveau logo et partage avec rôles éditeur ou lecteur.",
     "featured": False,
     "updated_at": now.date().isoformat(),
 }

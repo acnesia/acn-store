@@ -1,0 +1,62 @@
+name: Publier Mes Notes sur ACN Store
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'staging/mes-notes/**'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: mes-notes-store-publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Télécharger ACN Store
+        uses: actions/checkout@v6
+        with:
+          ref: main
+
+      - name: Vérifier les fichiers à publier
+        run: |
+          if [ ! -f staging/mes-notes/Mes-Notes-1.0.0.apk ] || [ ! -f staging/mes-notes/com.acnesia.mesnotes.png ]; then
+            echo "Aucun APK Mes Notes à publier."
+            exit 0
+          fi
+
+      - name: Créer la release ACN Store
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          TAG=com.acnesia.mesnotes-v1.0.0
+          APK=staging/mes-notes/Mes-Notes-1.0.0.apk
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            mkdir -p /tmp/mes-notes-existing
+            gh release download "$TAG" --pattern "$(basename "$APK")" --dir /tmp/mes-notes-existing
+            cmp "$APK" "/tmp/mes-notes-existing/$(basename "$APK")" || {
+              echo "Cette version existe avec un APK différent. Augmente versionName et versionCode."
+              exit 1
+            }
+          else
+            gh release create "$TAG" "$APK" --target main --title "Mes Notes 1.0.0" --notes "Première version de Mes Notes pour ACN Store."
+          fi
+
+      - name: Ajouter l’application au catalogue
+        run: |
+          set -euo pipefail
+          python3 tools/publish_mes_notes.py
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git pull --rebase --autostash origin main
+          git add catalog.json icons/com.acnesia.mesnotes.png
+          git rm staging/mes-notes/Mes-Notes-1.0.0.apk staging/mes-notes/com.acnesia.mesnotes.png
+          git commit -m "Publish Mes Notes 1.0.0 in ACN Store"
+          git push origin HEAD:main

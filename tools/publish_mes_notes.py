@@ -47,7 +47,11 @@ entry = {
     "featured": False,
     "updated_at": now.date().isoformat(),
 }
-for existing in catalog["apps"]:\n    if existing.get("id") == "com.acnesia.mesnotes":\n        existing["name"] = "Mes Notes (ancienne version)"\n        existing["tagline"] = "Notes locales de la version précédente"\ncatalog["apps"] = [app for app in catalog["apps"] if app.get("id") != APP_ID]
+for existing in catalog["apps"]:
+    if existing.get("id") == "com.acnesia.mesnotes":
+        existing["name"] = "Mes Notes (ancienne version)"
+        existing["tagline"] = "Notes locales de la version précédente"
+catalog["apps"] = [app for app in catalog["apps"] if app.get("id") != APP_ID]
 catalog["apps"].append(entry)
 catalog["generated_at"] = now.isoformat()
 CATALOG.write_text(

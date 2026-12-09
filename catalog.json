@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-07T05:10:00+00:00",
+  "generated_at": "2026-12-09T09:16:18.820010+00:00",
   "apps": [
     {
       "id": "com.voltpulse.battery",
@@ -484,6 +484,26 @@
       "changelog": "Première version : dressing local, recommandations par règles et fournisseurs IA configurables, looks enregistrés, collage PNG, sauvegarde/restauration ZIP.",
       "featured": false,
       "updated_at": "2026-12-07"
+    },
+    {
+      "id": "com.acnesia.mesnotes",
+      "name": "Mes Notes",
+      "developer": "ACN Development",
+      "category": "Productivité",
+      "tagline": "Tes notes, toujours avec toi",
+      "description": "Crée, modifie et supprime des notes simplement. Tes notes sont conservées localement sur ton téléphone.",
+      "version_name": "1.0.0",
+      "version_code": 1,
+      "min_sdk": 23,
+      "size_bytes": 17827,
+      "sha256": "7ca56d0aaa4018051171bf90fb7347a035b4e117f211741a434a7d37a9a17db7",
+      "download_url": "https://github.com/acnesia/acn-store/releases/download/com.acnesia.mesnotes-v1.0.0/Mes-Notes-1.0.0.apk",
+      "asset_name": "Mes-Notes-1.0.0.apk",
+      "icon_url": "https://raw.githubusercontent.com/acnesia/acn-store/main/icons/com.acnesia.mesnotes.png",
+      "screenshots": [],
+      "changelog": "Première version : création, modification et suppression de notes.",
+      "featured": false,
+      "updated_at": "2026-12-09"
     }
   ]
 }

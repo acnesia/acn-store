@@ -4,10 +4,10 @@ import json
 import pathlib
 import shutil
 
-APP_ID = "com.acnesia.mesnotes"
+APP_ID = "com.acnesia.mesnotes.v2"
 APP_NAME = "Mes Notes"
 VERSION_NAME = "1.1.0"
-VERSION_CODE = 2
+VERSION_CODE = 1
 MIN_SDK = 24
 APK = pathlib.Path("staging/mes-notes/Mes-Notes-1.1.0.apk")
 STAGED_ICON = pathlib.Path("staging/mes-notes/com.acnesia.mesnotes.png")
@@ -47,7 +47,7 @@ entry = {
     "featured": False,
     "updated_at": now.date().isoformat(),
 }
-catalog["apps"] = [app for app in catalog["apps"] if app.get("id") != APP_ID]
+for existing in catalog["apps"]:\n    if existing.get("id") == "com.acnesia.mesnotes":\n        existing["name"] = "Mes Notes (ancienne version)"\n        existing["tagline"] = "Notes locales de la version précédente"\ncatalog["apps"] = [app for app in catalog["apps"] if app.get("id") != APP_ID]
 catalog["apps"].append(entry)
 catalog["generated_at"] = now.isoformat()
 CATALOG.write_text(

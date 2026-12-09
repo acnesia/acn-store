@@ -36,7 +36,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          TAG=com.acnesia.mesnotes-v1.1.0
+          TAG=com.acnesia.mesnotes.v2-v1.1.0
           APK=staging/mes-notes/Mes-Notes-1.1.0.apk
           if gh release view "$TAG" >/dev/null 2>&1; then
             mkdir -p /tmp/mes-notes-existing
@@ -56,7 +56,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git pull --rebase --autostash origin main
-          git add catalog.json icons/com.acnesia.mesnotes.png
+          git add catalog.json icons/com.acnesia.mesnotes.v2.png
           git rm staging/mes-notes/Mes-Notes-1.1.0.apk staging/mes-notes/com.acnesia.mesnotes.png
           git commit -m "Publish Mes Notes 1.1.0 in ACN Store"
           git push origin HEAD:main

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-09T09:16:18.820010+00:00",
+  "generated_at": "2026-12-18T11:46:55.636474+00:00",
   "apps": [
     {
       "id": "com.voltpulse.battery",
@@ -504,6 +504,32 @@
       "changelog": "Première version : création, modification et suppression de notes.",
       "featured": false,
       "updated_at": "2026-12-09"
+    },
+    {
+      "id": "fr.lensflow.pro",
+      "name": "LensFlow Pro",
+      "developer": "ACN Development",
+      "category": "Photo",
+      "tagline": "Importe tes photos Canon et pilote ton boîtier",
+      "description": "Parcours ta carte SD, sélectionne tes photos et transfère les originaux en Wi-Fi CCAPI ou par USB-C. Retrouve tes imports dans une file persistante avec contrôle d’intégrité. Le Studio permet de recadrer, retoucher et partager des copies depuis ton téléphone. Les commandes à distance dépendent du boîtier. Activation CCAPI parfois nécessaire. Compatibilité physique EOS R50 et HyperOS à confirmer. Bluetooth et PTP/IP expérimentaux.",
+      "version_name": "1.0.0",
+      "version_code": 1,
+      "min_sdk": 29,
+      "size_bytes": 75681147,
+      "sha256": "da25031a72178a36e765f62045d3eaba53f884c572a0835ebb57699c3f52783f",
+      "download_url": "https://github.com/acnesia/acn-store/releases/download/fr.lensflow.pro-v1.0.0/LensFlow-Pro-v1.0.0.apk",
+      "asset_name": "LensFlow-Pro-v1.0.0.apk",
+      "icon_url": "https://raw.githubusercontent.com/acnesia/acn-store/main/icons/fr.lensflow.pro.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/fr.lensflow.pro_1.png",
+        "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/fr.lensflow.pro_2.png",
+        "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/fr.lensflow.pro_3.png",
+        "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/fr.lensflow.pro_4.png",
+        "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/fr.lensflow.pro_5.png"
+      ],
+      "changelog": "Première version avec galerie, transferts vérifiés, télécommande CCAPI et Studio photo et vidéo local.",
+      "featured": false,
+      "updated_at": "2026-12-18"
     }
   ]
 }

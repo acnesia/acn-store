@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-19T16:00:18Z",
+  "generated_at": "2026-12-19T18:13:25Z",
   "apps": [
     {
       "id": "com.voltpulse.battery",
@@ -538,16 +538,16 @@
       "category": "Productivité",
       "tagline": "Agenda, missions, Focus & suivi en direct à deux",
       "description": "Organise ton quotidien en duo dans un espace privé limité strictement à deux personnes. Agenda partagé, missions avec sous-tâches, récurrences et validation partenaire, services On Duty / Off Duty avec statistiques comparatives, XP, niveaux, récompenses, Mode Focus avec filtre d'accessibilité, assistant IA local de vérification, optimisation automatique des photos et partage d'écran WebRTC avec consentement explicite. Synchronisé en temps réel via Firebase.",
-      "version_name": "1.2.0",
-      "version_code": 3,
+      "version_name": "1.2.1",
+      "version_code": 4,
       "min_sdk": 29,
-      "size_bytes": 3361687,
-      "sha256": "de8baedc5b325d965c730c5570bc35c7884191abe61910da538564fd0f992624",
-      "download_url": "https://github.com/acnesia/acn-store/releases/download/fr.duo.studio-v1.2.0/DUO-v1.2.0.apk",
-      "asset_name": "DUO-v1.2.0.apk",
+      "size_bytes": 4579950,
+      "sha256": "bf4efc7b36b17892aaca22bfc93a1985e8704cf9403c5479f425a13e5e2bc72d",
+      "download_url": "https://github.com/acnesia/acn-store/releases/download/fr.duo.studio-v1.2.1/DUO-v1.2.1.apk",
+      "asset_name": "DUO-v1.2.1.apk",
       "icon_url": "https://raw.githubusercontent.com/acnesia/acn-store/main/icons/fr.duo.studio.png",
       "screenshots": [],
-      "changelog": "Connexion Google officielle (Credential Manager), synchronisation Firebase duo-studio-6aee0 fiabilisée et isolée par couple, optimisation auto des photos, IA locale enrichie, partage d'écran WebRTC stabilisé (STUN/TURN), avatars lumineux et statistiques comparatives entre partenaires.",
+      "changelog": "Nouvelle page de connexion obligatoire avant d'accéder à l'application, correction du crash et de l'échec Google Sign-In (règles R8 Credential Manager + flux GetSignInWithGoogleOption adapté à HyperOS), et correction des freezes (Mode Focus, Keystore et AlarmManager hors thread UI).",
       "featured": true,
       "updated_at": "2026-12-19"
     }

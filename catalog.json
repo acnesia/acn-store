@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-19T18:16:53Z",
+  "generated_at": "2026-12-19T18:20:17Z",
   "apps": [
     {
       "id": "com.voltpulse.battery",
@@ -538,16 +538,16 @@
       "category": "Productivité",
       "tagline": "Agenda, missions, Focus & suivi en direct à deux",
       "description": "Organise ton quotidien en duo dans un espace privé limité strictement à deux personnes. Agenda partagé, missions avec sous-tâches, récurrences et validation partenaire, services On Duty / Off Duty avec statistiques comparatives, XP, niveaux, récompenses, Mode Focus avec filtre d'accessibilité, assistant IA local de vérification, optimisation automatique des photos et partage d'écran WebRTC avec consentement explicite. Synchronisé en temps réel via Firebase.",
-      "version_name": "1.2.2",
-      "version_code": 5,
+      "version_name": "1.2.3",
+      "version_code": 6,
       "min_sdk": 29,
-      "size_bytes": 4579950,
-      "sha256": "a1ae12f2810c385de121070f64c14d64a5b1897d1e588caed4437adebf0f0613",
-      "download_url": "https://github.com/acnesia/acn-store/releases/download/fr.duo.studio-v1.2.2/DUO-v1.2.2.apk",
-      "asset_name": "DUO-v1.2.2.apk",
+      "size_bytes": 4596334,
+      "sha256": "6680cc459f80d3ad7a31b8e7e34cae94ba51fd9bf6246c547fd439e1240af6bc",
+      "download_url": "https://github.com/acnesia/acn-store/releases/download/fr.duo.studio-v1.2.3/DUO-v1.2.3.apk",
+      "asset_name": "DUO-v1.2.3.apk",
       "icon_url": "https://raw.githubusercontent.com/acnesia/acn-store/main/icons/fr.duo.studio.png",
       "screenshots": [],
-      "changelog": "Fiabilisation HTTP Firebase Auth/RTDB (UTF-8, fixed-length streaming), fallback AndroidKeyStore pour HyperOS, et diagnostic réseau exact affiché sur l'écran de connexion.",
+      "changelog": "Refonte visuelle & UX : barre de navigation flottante moderne, tableau de bord avec indicateurs rapides (à faire / retards / niveau / série), pastilles statut/priorité/XP sur les missions et états vides accueillants.",
       "featured": true,
       "updated_at": "2026-12-19"
     }

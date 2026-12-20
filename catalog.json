@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-20T08:10:43Z",
+  "generated_at": "2026-12-20T08:17:29Z",
   "apps": [
     {
       "id": "com.voltpulse.battery",
@@ -537,17 +537,17 @@
       "developer": "ACN Development",
       "category": "Productivité",
       "tagline": "Agenda, missions, Focus & suivi en direct à deux",
-      "description": "Organise ton quotidien en duo dans un espace privé limité strictement à deux personnes. Agenda Jour/Semaine/Mois, missions communes & rendez-vous, sous-tâches, récurrences quotidiennes/hebdo/mensuelles, édition complète, validation partenaire avec commentaire, services On Duty / Off Duty avec stats et comparaison XP, objectifs communs, Mode Focus avec historique, galerie médias avec aperçu intégré, assistant IA local, notifications personnalisables et partage d'écran WebRTC avec consentement explicite.",
-      "version_name": "1.3.0",
-      "version_code": 8,
+      "description": "Organise ton quotidien en duo dans un espace privé limité strictement à deux personnes. Agenda Jour/Semaine/Mois, missions communes & rendez-vous, sous-tâches, récurrences quotidiennes/hebdo/mensuelles, édition complète à droits égaux, validation partenaire avec commentaire, workflow contenus interactif, services On Duty / Off Duty avec stats et comparaison XP, objectifs communs, défis perso & duo, Mode Focus avec historique auto, galerie médias avec aperçu intégré, assistant IA local, notifications personnalisables et partage d'écran WebRTC avec consentement explicite.",
+      "version_name": "1.3.1",
+      "version_code": 9,
       "min_sdk": 29,
       "size_bytes": 4629102,
-      "sha256": "27c3ed069c1937a9089cd12b3ca597cc456c563ffe1a10887e9e589681f77533",
-      "download_url": "https://github.com/acnesia/acn-store/releases/download/fr.duo.studio-v1.3.0/DUO-v1.3.0.apk",
-      "asset_name": "DUO-v1.3.0.apk",
+      "sha256": "740236f7f7a6daf6e9ec914d1bc948cad93fb17fd9962c2e627cb8cf23d3f631",
+      "download_url": "https://github.com/acnesia/acn-store/releases/download/fr.duo.studio-v1.3.1/DUO-v1.3.1.apk",
+      "asset_name": "DUO-v1.3.1.apk",
       "icon_url": "https://raw.githubusercontent.com/acnesia/acn-store/main/icons/fr.duo.studio.png",
       "screenshots": [],
-      "changelog": "Cahier des charges complet : missions communes & rendez-vous, récurrence mensuelle, édition complète, validation avec commentaire, agenda Jour/Semaine/Mois + historique, historique Focus vs On Duty, comparaison XP duo, galerie médias avec aperçu intégré, objectifs communs et notifications personnalisables.",
+      "changelog": "Workflow contenus interactif (Brouillon → À valider → Prêt/Publié), droits égaux d'édition des missions entre partenaires, enregistrement automatique des sessions Focus, validation atomique avec commentaire, défi personnel 7 jours et activité récente du partenaire sur l'accueil.",
       "featured": true,
       "updated_at": "2026-12-20"
     }

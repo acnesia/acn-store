@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-20T09:10:12Z",
+  "generated_at": "2026-12-20T09:18:38Z",
   "apps": [
     {
       "id": "com.voltpulse.battery",
@@ -537,17 +537,17 @@
       "developer": "ACN Development",
       "category": "Productivité",
       "tagline": "Agenda, missions, Focus & suivi en direct à deux",
-      "description": "Organise ton quotidien en duo dans un espace privé limité strictement à deux personnes. Tutoriel interactif intégré (relançable depuis Paramètres), gestion complète des autorisations avec guide pas-à-pas HyperOS, accueil épuré avec On Duty/Off Duty en direct, agenda Jour/Semaine/Mois, missions communes & rendez-vous, validation partenaire avec commentaire, workflow contenus, objectifs communs, gamification XP et partage d'écran simple façon Discord via Firebase (sans WebRTC ni TURN).",
-      "version_name": "1.6.0",
-      "version_code": 13,
+      "description": "Organise ton quotidien en duo dans un espace privé limité strictement à deux personnes. Tutoriel interactif intégré (relançable depuis Paramètres), gestion complète des autorisations avec guide pas-à-pas HyperOS, accueil épuré avec On Duty/Off Duty et notifications de service en direct, agenda Jour/Semaine/Mois, missions communes & rendez-vous, validation partenaire avec commentaire, workflow contenus, objectifs communs, gamification XP et partage d'écran simple façon Discord via Firebase.",
+      "version_name": "1.6.1",
+      "version_code": 14,
       "min_sdk": 29,
-      "size_bytes": 4612750,
-      "sha256": "3c397f898a392bf8f117010306428c3e8bddfec8010e4445c87740736dc61757",
-      "download_url": "https://github.com/acnesia/acn-store/releases/download/fr.duo.studio-v1.6.0/DUO-v1.6.0.apk",
-      "asset_name": "DUO-v1.6.0.apk",
+      "size_bytes": 4612746,
+      "sha256": "f67eb1a2af3da9956fdfda57041dc7dd44d8f9f62b1001230572d4d51dc00027",
+      "download_url": "https://github.com/acnesia/acn-store/releases/download/fr.duo.studio-v1.6.1/DUO-v1.6.1.apk",
+      "asset_name": "DUO-v1.6.1.apk",
       "icon_url": "https://raw.githubusercontent.com/acnesia/acn-store/main/icons/fr.duo.studio.png",
       "screenshots": [],
-      "changelog": "Partage d'écran simplifié façon Discord directement via Firebase (sans WebRTC ni TURN) : clic sur Écran → Accepter / Refuser → direct immédiat sur 4G/5G/Wi-Fi, arrêt à tout moment.",
+      "changelog": "Notifications de service améliorées (alerte partenaire claire avec ID unique + confirmation locale à la prise/fin de service) et guide HyperOS mis à jour pour débloquer l'autorisation restreinte.",
       "featured": true,
       "updated_at": "2026-12-20"
     }

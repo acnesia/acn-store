@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-26T13:52:00Z",
+  "generated_at": "2026-12-26T14:01:00Z",
   "apps": [
     {
       "id": "com.voltpulse.battery",
@@ -538,16 +538,16 @@
       "category": "Productivité",
       "tagline": "Agenda, missions, Focus & suivi en direct à deux",
       "description": "Espace privé à deux : messagerie intégrée (nudges, vocaux, médias chiffrés Local/VPS), Focus forcé consenti (1h max / plafond 1h30, cooldown 5h, déblocage auto par quota photos, liste noire ou blanche), missions complètes (suppression, réouverture, duplication, réassignation, éditeur complet, modèles, idées rapides, vue Timeline), rappels périodiques avec heures de silence, coffre médias AES-256-GCM (Local avec bascule VPS, jamais sur Firebase en mode strict) et partage d'écran indépendant (2/5/15 min).",
-      "version_name": "2.0.0",
-      "version_code": 17,
+      "version_name": "2.0.1",
+      "version_code": 18,
       "min_sdk": 29,
-      "size_bytes": 4982034,
-      "sha256": "e8b8c9f69446643a2b08ec1fb22029e588840e125efc6d58cee131f03eb29aa7",
-      "download_url": "https://github.com/acnesia/acn-store/releases/download/fr.duo.studio-v2.0.0/DUO-v2.0.0.apk",
-      "asset_name": "DUO-v2.0.0.apk",
+      "size_bytes": 4998418,
+      "sha256": "0bbdc304fdf8bc7f7bc0f30045d29dd62091bb67785929428f4d339717972fee",
+      "download_url": "https://github.com/acnesia/acn-store/releases/download/fr.duo.studio-v2.0.1/DUO-v2.0.1.apk",
+      "asset_name": "DUO-v2.0.1.apk",
       "icon_url": "https://raw.githubusercontent.com/acnesia/acn-store/main/icons/fr.duo.studio.png",
       "screenshots": [],
-      "changelog": "• Messagerie privée (Chat) : nudges rapides, vocaux, médias chiffrés Local/VPS, citations, réactions, épinglage et accusés de lecture.\n• Focus forcé consenti : 1h max (plafond 1h30 si quota non atteint), cooldown 5h, déblocage auto par quota photos, liste noire ou blanche, verrou strict et demande de pause.\n• Missions complètes : suppression (série + annulation 5s), réouverture, duplication, réassignation, éditeur complet, modèles, idées rapides et vue Timeline.\n• Rappels périodiques toutes les X min avec heures de silence et alarmes exactes.\n• Coffre Médias Privé AES-256-GCM (Local/VPS, jamais Firebase en mode strict) + anti-capture FLAG_SECURE.\n• Partage d'écran indépendant (2/5/15 min, plein écran) et panneau Web privé Local/VPS.",
+      "changelog": "• Synchronisation réelle des applications : quand tu forces/proposes un Focus ou crées une mission pour ton partenaire, la liste affiche ses vraies applications installées (et lui voit les tiennes).\n• Détection garantie de l'Appareil photo (ACTION_IMAGE_CAPTURE) même si l'icône est masquée.\n• Bouton Actualiser directement dans le sélecteur d'applications.",
       "featured": true,
       "updated_at": "2026-12-26"
     }

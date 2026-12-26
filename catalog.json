@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-26T23:11:25Z",
+  "generated_at": "2026-12-26T23:47:48Z",
   "apps": [
     {
       "id": "com.voltpulse.battery",
@@ -556,23 +556,22 @@
       "name": "MyMusic",
       "developer": "ACN Development",
       "category": "Multimédia",
-      "tagline": "Votre musique du PC au téléphone, même hors ligne",
-      "description": "Cette édition personnelle nécessite MyMusic Personnel 2.0 sur PC Windows pour associer le téléphone et transférer vos fichiers via le Wi-Fi. Retrouvez vos artistes, albums, mix et playlists, puis écoutez les titres téléchargés sans réseau. Choisissez la qualité audio, ajustez l’égaliseur et reprenez votre file de lecture sur un autre appareil. La recherche locale fonctionne sans clé. La recherche YouTube facultative ouvre les vidéos sur YouTube. Seuls vos fichiers personnels peuvent être téléchargés.",
-      "version_name": "2.0.0",
-      "version_code": 20000,
+      "tagline": "Vos fichiers et playlists sur Windows et Android",
+      "description": "Connectez-vous avec Google pour retrouver vos titres sur plusieurs appareils, même lorsque votre PC est éteint. Ajoutez vos fichiers personnels dans les réglages, synchronisez vos playlists et vos favoris et enregistrez les morceaux à écouter hors ligne sur chaque appareil. Espace de 1 Go par compte, 200 Mo maximum par fichier. La recherche YouTube nécessite votre propre clé. Téléchargez la version Windows sur https://mymusic.mybluebird.fr/",
+      "version_name": "3.0.0",
+      "version_code": 30000,
       "min_sdk": 23,
-      "size_bytes": 3810718,
-      "sha256": "d67b11cf32737eb7bbe9c43ae826513228b636e2a4742c789a14894e1222028c",
-      "download_url": "https://github.com/acnesia/acn-store/releases/download/com.acn.mymusic.personal-v2.0.0/MyMusic-2.0.0.apk",
-      "asset_name": "MyMusic-2.0.0.apk",
+      "size_bytes": 3813251,
+      "sha256": "3003f50d7c5b8c2377e382712fcac721bf658b769c1728cb32ab41889e044c7f",
+      "download_url": "https://github.com/acnesia/acn-store/releases/download/com.acn.mymusic.personal-v3.0.0/MyMusic-3.0.0.apk",
+      "asset_name": "MyMusic-3.0.0.apk",
       "icon_url": "https://raw.githubusercontent.com/acnesia/acn-store/main/icons/com.acn.mymusic.personal.png",
       "screenshots": [
         "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acn.mymusic.personal_1.png",
         "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acn.mymusic.personal_2.png",
-        "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acn.mymusic.personal_3.png",
-        "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acn.mymusic.personal_4.png"
+        "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acn.mymusic.personal_3.png"
       ],
-      "changelog": "• Jumelage par QR code et synchronisation de la bibliothèque.\n• Téléchargements avec pause, reprise et option Wi-Fi uniquement.\n• Écoute hors ligne, mix personnels, égaliseur et fondu enchaîné.",
+      "changelog": "• Connexion Google et bibliothèque synchronisée sans serveur sur le PC.\n• Partage de la file et de la position de lecture.\n• Avant la mise à jour, exportez vos listes. Les fichiers et les téléchargements de la version locale ne sont pas transférés automatiquement.",
       "featured": false,
       "updated_at": "2026-12-26"
     }

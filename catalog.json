@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-27T12:59:43Z",
+  "generated_at": "2026-12-27T13:11:57Z",
   "apps": [
     {
       "id": "com.acnesia.partyhub",
@@ -579,22 +579,22 @@
       "name": "MyMusic",
       "developer": "ACN Development",
       "category": "Multimédia",
-      "tagline": "Votre musique en direct sur Android et Windows",
-      "description": "Recherchez un artiste ou un titre et lancez la lecture directement dans MyMusic, sans importer de fichier. Connectez-vous avec Google via votre navigateur pour synchroniser vos favoris, playlists et historique entre Windows et Android, ou essayez le mode invité. Seuls vos fichiers personnels (1 Go par compte, 200 Mo max par fichier) peuvent être téléchargés pour une écoute hors ligne. Version Windows sur https://mymusic.mybluebird.fr/",
-      "version_name": "3.8.1",
-      "version_code": 30801,
+      "tagline": "Vos titres en audio seul, même hors ligne",
+      "description": "Écoutez vos fichiers personnels en entier sur Android et Windows. Importez vos musiques ou gardez le son de vos vidéos MP4 et WebM en MP3. Téléchargez vos titres sur chaque appareil pour les écouter sans réseau. Le cloud offre 1 Go par compte et accepte jusqu’à 200 Mo par fichier. La connexion Google synchronise vos favoris, vos playlists et votre historique. En mode audio seul, les titres du catalogue sans copie personnelle proposent un extrait de 30 secondes si disponible. Version Windows sur https://mymusic.mybluebird.fr/",
+      "version_name": "3.9.0",
+      "version_code": 30900,
       "min_sdk": 23,
-      "size_bytes": 3827138,
-      "sha256": "19a77d4bca516432da271cfa7a7f30eeef70fc6b9e0f9c96b2ed53a694876ef0",
-      "download_url": "https://github.com/acnesia/acn-store/releases/download/com.acn.mymusic.personal-v3.8.1/MyMusic-3.8.1.apk",
-      "asset_name": "MyMusic-3.8.1.apk",
+      "size_bytes": 3827178,
+      "sha256": "f079a0596d55d4b9a9b951503570e23f8a64953db89e21d6f5f6195a38a819e6",
+      "download_url": "https://github.com/acnesia/acn-store/releases/download/com.acn.mymusic.personal-v3.9.0/MyMusic-3.9.0.apk",
+      "asset_name": "MyMusic-3.9.0.apk",
       "icon_url": "https://raw.githubusercontent.com/acnesia/acn-store/main/icons/com.acn.mymusic.personal.png",
       "screenshots": [
         "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acn.mymusic.personal_1.png",
         "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acn.mymusic.personal_2.png",
         "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acn.mymusic.personal_3.png"
       ],
-      "changelog": "• Correction critique de la mini-barre de lecture (pochette cadrée à 44 px au lieu d’envahir l’écran).\n• Lecture audio en arrière-plan renforcée (WakeLock, WifiLock, focus audio et timers WebView actifs).\n• Mini-lecteur vidéo plus discret avec bouton Audio seul en un clic.\n• Repli propre sur l’icône musicale si une pochette ne charge pas.",
+      "changelog": "• L’audio seul est activé par défaut.\n• La lecture continue quand l’écran s’éteint.\n• Téléchargez tous vos fichiers cloud en une fois ou dès leur import.\n• Gardez la piste audio de vos vidéos personnelles en MP3.\n• Le premier téléchargement vérifie correctement l’espace libre.",
       "featured": false,
       "updated_at": "2026-12-27"
     }

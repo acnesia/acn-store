@@ -558,20 +558,20 @@
       "category": "Multimédia",
       "tagline": "Votre musique en direct sur Android et Windows",
       "description": "Recherchez un artiste ou un titre et lancez la lecture directement dans MyMusic, sans importer de fichier. Connectez-vous avec Google via votre navigateur pour synchroniser vos favoris, playlists et historique entre Windows et Android, ou essayez le mode invité. Seuls vos fichiers personnels (1 Go par compte, 200 Mo max par fichier) peuvent être téléchargés pour une écoute hors ligne. Version Windows sur https://mymusic.mybluebird.fr/",
-      "version_name": "3.8.0",
-      "version_code": 30800,
+      "version_name": "3.8.1",
+      "version_code": 30801,
       "min_sdk": 23,
-      "size_bytes": 3825944,
-      "sha256": "ca817ed4eae21c92b2632a626fde6d4d04fa8ba2a5bfb2afbf29ef1da5967203",
-      "download_url": "https://github.com/acnesia/acn-store/releases/download/com.acn.mymusic.personal-v3.8.0/MyMusic-3.8.0.apk",
-      "asset_name": "MyMusic-3.8.0.apk",
+      "size_bytes": 3827138,
+      "sha256": "19a77d4bca516432da271cfa7a7f30eeef70fc6b9e0f9c96b2ed53a694876ef0",
+      "download_url": "https://github.com/acnesia/acn-store/releases/download/com.acn.mymusic.personal-v3.8.1/MyMusic-3.8.1.apk",
+      "asset_name": "MyMusic-3.8.1.apk",
       "icon_url": "https://raw.githubusercontent.com/acnesia/acn-store/main/icons/com.acn.mymusic.personal.png",
       "screenshots": [
         "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acn.mymusic.personal_1.png",
         "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acn.mymusic.personal_2.png",
         "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acn.mymusic.personal_3.png"
       ],
-      "changelog": "• Refonte complète de l’interface mobile façon Spotify.\n• Pause/lecture, barre de progression et notifications Android corrigées.\n• Menus et modales toujours affichés au-dessus du lecteur vidéo.\n• Paroles synchronisées rétablies avec bouton Réessayer.\n• Option Mode audio légal uniquement (sans vidéo) dans Réglages.",
+      "changelog": "• Correction critique de la mini-barre de lecture (pochette cadrée à 44 px au lieu d’envahir l’écran).\n• Lecture audio en arrière-plan renforcée (WakeLock, WifiLock, focus audio et timers WebView actifs).\n• Mini-lecteur vidéo plus discret avec bouton Audio seul en un clic.\n• Repli propre sur l’icône musicale si une pochette ne charge pas.",
       "featured": false,
       "updated_at": "2026-12-27"
     }

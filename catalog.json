@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-26T23:59:16Z",
+  "generated_at": "2026-12-27T00:34:42Z",
   "apps": [
     {
       "id": "com.voltpulse.battery",
@@ -556,24 +556,24 @@
       "name": "MyMusic",
       "developer": "ACN Development",
       "category": "Multimédia",
-      "tagline": "Recherchez vos artistes et retrouvez vos favoris",
-      "description": "Tapez un artiste ou un titre pour afficher des suggestions musicales. Validez pour afficher les vidéos YouTube, selon le quota disponible. Collez un lien et ajoutez la vidéo aux favoris depuis le lecteur. Essayez le mode invité sans sauvegarde ou connectez-vous avec Google pour synchroniser votre bibliothèque sur Windows et Android. Seuls vos fichiers personnels peuvent être téléchargés pour une écoute hors ligne. Stockage de 1 Go par compte, 200 Mo maximum par fichier. Version Windows sur https://mymusic.mybluebird.fr/",
-      "version_name": "3.1.0",
-      "version_code": 30100,
+      "tagline": "Votre musique en direct sur Android et Windows",
+      "description": "Recherchez un artiste ou un titre et lancez la lecture directement dans MyMusic, sans importer de fichier. Connectez-vous avec Google via votre navigateur pour synchroniser vos favoris, playlists et historique entre Windows et Android, ou essayez le mode invité. Seuls vos fichiers personnels (1 Go par compte, 200 Mo max par fichier) peuvent être téléchargés pour une écoute hors ligne. Version Windows sur https://mymusic.mybluebird.fr/",
+      "version_name": "3.7.0",
+      "version_code": 30700,
       "min_sdk": 23,
-      "size_bytes": 3815434,
-      "sha256": "cc699b8af0c9690bb2aee4656732889b31fb546e48dadf094ed617d79b12bfca",
-      "download_url": "https://github.com/acnesia/acn-store/releases/download/com.acn.mymusic.personal-v3.1.0/MyMusic-3.1.0.apk",
-      "asset_name": "MyMusic-3.1.0.apk",
+      "size_bytes": 3821410,
+      "sha256": "e778c5678e487c473544e88b9c05a45cbfc80d5166fafa87a87cbe03e050dc41",
+      "download_url": "https://github.com/acnesia/acn-store/releases/download/com.acn.mymusic.personal-v3.7.0/MyMusic-3.7.0.apk",
+      "asset_name": "MyMusic-3.7.0.apk",
       "icon_url": "https://raw.githubusercontent.com/acnesia/acn-store/main/icons/com.acn.mymusic.personal.png",
       "screenshots": [
         "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acn.mymusic.personal_1.png",
         "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acn.mymusic.personal_2.png",
         "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acn.mymusic.personal_3.png"
       ],
-      "changelog": "• Suggestions musicales et recherche YouTube avec quota partagé.\n• Favoris depuis le lecteur et affichage réduit pendant la navigation.\n• Mode invité temporaire sans synchronisation.\n• Depuis la version 2, exportez vos listes avant la mise à jour.",
+      "changelog": "• Lecture directe depuis la recherche et les playlists avec résolution partagée.\n• Connexion Google simplifiée via Chrome (code pré-rempli et retour automatique).\n• Menu des trois points réparé dans Favoris et fermeture vidéo sans blocage.\n• Nouveaux Réglages, interface modernisée et icônes animées.",
       "featured": false,
-      "updated_at": "2026-12-26"
+      "updated_at": "2026-12-27"
     }
   ]
 }

@@ -558,20 +558,20 @@
       "category": "Multimédia",
       "tagline": "Votre musique en direct sur Android et Windows",
       "description": "Recherchez un artiste ou un titre et lancez la lecture directement dans MyMusic, sans importer de fichier. Connectez-vous avec Google via votre navigateur pour synchroniser vos favoris, playlists et historique entre Windows et Android, ou essayez le mode invité. Seuls vos fichiers personnels (1 Go par compte, 200 Mo max par fichier) peuvent être téléchargés pour une écoute hors ligne. Version Windows sur https://mymusic.mybluebird.fr/",
-      "version_name": "3.7.0",
-      "version_code": 30700,
+      "version_name": "3.8.0",
+      "version_code": 30800,
       "min_sdk": 23,
-      "size_bytes": 3821410,
-      "sha256": "e778c5678e487c473544e88b9c05a45cbfc80d5166fafa87a87cbe03e050dc41",
-      "download_url": "https://github.com/acnesia/acn-store/releases/download/com.acn.mymusic.personal-v3.7.0/MyMusic-3.7.0.apk",
-      "asset_name": "MyMusic-3.7.0.apk",
+      "size_bytes": 3825944,
+      "sha256": "ca817ed4eae21c92b2632a626fde6d4d04fa8ba2a5bfb2afbf29ef1da5967203",
+      "download_url": "https://github.com/acnesia/acn-store/releases/download/com.acn.mymusic.personal-v3.8.0/MyMusic-3.8.0.apk",
+      "asset_name": "MyMusic-3.8.0.apk",
       "icon_url": "https://raw.githubusercontent.com/acnesia/acn-store/main/icons/com.acn.mymusic.personal.png",
       "screenshots": [
         "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acn.mymusic.personal_1.png",
         "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acn.mymusic.personal_2.png",
         "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acn.mymusic.personal_3.png"
       ],
-      "changelog": "• Lecture directe depuis la recherche et les playlists avec résolution partagée.\n• Connexion Google simplifiée via Chrome (code pré-rempli et retour automatique).\n• Menu des trois points réparé dans Favoris et fermeture vidéo sans blocage.\n• Nouveaux Réglages, interface modernisée et icônes animées.",
+      "changelog": "• Refonte complète de l’interface mobile façon Spotify.\n• Pause/lecture, barre de progression et notifications Android corrigées.\n• Menus et modales toujours affichés au-dessus du lecteur vidéo.\n• Paroles synchronisées rétablies avec bouton Réessayer.\n• Option Mode audio légal uniquement (sans vidéo) dans Réglages.",
       "featured": false,
       "updated_at": "2026-12-27"
     }

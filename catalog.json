@@ -1,7 +1,30 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-27T00:34:42Z",
+  "generated_at": "2026-12-27T12:59:43Z",
   "apps": [
+    {
+      "id": "com.acnesia.partyhub",
+      "name": "On joue à quoi ?",
+      "developer": "ACN Development",
+      "category": "Jeux",
+      "tagline": "10 jeux de soirée dans une seule app",
+      "description": "Le hub de soirée ultime : Action ou Vérité, Photo Roulette (interface refaite + aléatoire 100 % galerie sans doublons), Je n'ai jamais, Tu préfères, Qui de nous, La Bombe, Imposteur, 7 Secondes, Mots Interdits et Le Cercle des Rois. Tous avec modes Famille, Ados & Adulte, Boutique de Pouvoirs, compte global, amis, cartes perso et stats unifiées.",
+      "version_name": "1.0.0",
+      "version_code": 1,
+      "min_sdk": 24,
+      "size_bytes": 48513850,
+      "sha256": "6359b8704000ce1265077e9890baf47597cbf73e6e59c5a793375789b9190355",
+      "download_url": "https://github.com/acnesia/acn-store/releases/download/com.acnesia.partyhub-v1.0.0/On-joue-a-quoi-1.0.0.apk",
+      "asset_name": "On-joue-a-quoi-1.0.0.apk",
+      "icon_url": "https://raw.githubusercontent.com/acnesia/acn-store/main/icons/com.acnesia.partyhub.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acnesia.partyhub_1.png",
+        "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acnesia.partyhub_2.png"
+      ],
+      "changelog": "• Sortie v1.0.0 : 10 jeux complets réunis dans un nouveau design rétro jaune doré\n• Refonte totale de Photo Roulette (aléatoire sur toute la galerie, zéro doublon, fix annulation)\n• 3 niveaux d'intensité (Famille, Ados, Adulte) + Boutique de Pouvoirs dans chaque jeu\n• Compte global, amis, invitations, cartes perso unifiées et profil/classement",
+      "featured": true,
+      "updated_at": "2026-12-27"
+    },
     {
       "id": "com.voltpulse.battery",
       "name": "VoltPulse",

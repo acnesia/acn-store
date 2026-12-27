@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-27T13:11:57Z",
+  "generated_at": "2026-12-27T13:24:58Z",
   "apps": [
     {
       "id": "com.acnesia.partyhub",
@@ -580,21 +580,21 @@
       "developer": "ACN Development",
       "category": "Multimédia",
       "tagline": "Vos titres en audio seul, même hors ligne",
-      "description": "Écoutez vos fichiers personnels en entier sur Android et Windows. Importez vos musiques ou gardez le son de vos vidéos MP4 et WebM en MP3. Téléchargez vos titres sur chaque appareil pour les écouter sans réseau. Le cloud offre 1 Go par compte et accepte jusqu’à 200 Mo par fichier. La connexion Google synchronise vos favoris, vos playlists et votre historique. En mode audio seul, les titres du catalogue sans copie personnelle proposent un extrait de 30 secondes si disponible. Version Windows sur https://mymusic.mybluebird.fr/",
-      "version_name": "3.9.0",
-      "version_code": 30900,
+      "description": "Écoutez vos fichiers en entier et sans abonnement sur Android et Windows. Associez un titre du catalogue ou un lien YouTube à votre propre fichier audio ou vidéo. Le lien sert à retrouver ce fichier et ne télécharge pas la bande-son de YouTube. Pour écouter hors ligne, téléchargez vos fichiers sur chaque appareil. Le cloud dispose de 1 Go par compte et accepte jusqu’à 200 Mo par fichier. Version Windows sur https://mymusic.mybluebird.fr/",
+      "version_name": "3.10.0",
+      "version_code": 31000,
       "min_sdk": 23,
-      "size_bytes": 3827178,
-      "sha256": "f079a0596d55d4b9a9b951503570e23f8a64953db89e21d6f5f6195a38a819e6",
-      "download_url": "https://github.com/acnesia/acn-store/releases/download/com.acn.mymusic.personal-v3.9.0/MyMusic-3.9.0.apk",
-      "asset_name": "MyMusic-3.9.0.apk",
+      "size_bytes": 3828000,
+      "sha256": "1f77ea145bd4ab73045d41f6b9e2c015b783386052b5864d997519b2a091092c",
+      "download_url": "https://github.com/acnesia/acn-store/releases/download/com.acn.mymusic.personal-v3.10.0/MyMusic-3.10.0.apk",
+      "asset_name": "MyMusic-3.10.0.apk",
       "icon_url": "https://raw.githubusercontent.com/acnesia/acn-store/main/icons/com.acn.mymusic.personal.png",
       "screenshots": [
         "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acn.mymusic.personal_1.png",
         "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acn.mymusic.personal_2.png",
         "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acn.mymusic.personal_3.png"
       ],
-      "changelog": "• L’audio seul est activé par défaut.\n• La lecture continue quand l’écran s’éteint.\n• Téléchargez tous vos fichiers cloud en une fois ou dès leur import.\n• Gardez la piste audio de vos vidéos personnelles en MP3.\n• Le premier téléchargement vérifie correctement l’espace libre.",
+      "changelog": "• Les extraits automatiques de 30 secondes sont supprimés.\n• Associez vos fichiers à un titre ou à un lien pour les retrouver sur vos appareils.\n• Le même lien retrouve votre fichier téléchargé hors ligne.\n• Les playlists passent les titres sans fichier associé en mode audio seul.",
       "featured": false,
       "updated_at": "2026-12-27"
     }

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-28T13:01:51Z",
+  "generated_at": "2026-12-28T13:23:28Z",
   "apps": [
     {
       "id": "com.acnesia.partyhub",
@@ -9,19 +9,19 @@
       "category": "Jeux",
       "tagline": "10 jeux de soirée dans une seule app",
       "description": "Le hub ultime pour vos soirées : Action ou Vérité, Photo Roulette, Imposteur, La Bombe, Je n'ai jamais, Tu préfères, Qui de nous, 7 Secondes, Mots Interdits et Cercle des Rois. 4 thèmes (dont Noir OLED), liste d'amis, notifications, salons avec vote et cartes perso.",
-      "version_name": "1.3.3",
-      "version_code": 7,
+      "version_name": "1.4.0",
+      "version_code": 8,
       "min_sdk": 24,
-      "size_bytes": 49164301,
-      "sha256": "db503e5765d8f42f87fa4b6a614a8f9106c57a47a205e128b6d8d90134e0b782",
-      "download_url": "https://github.com/acnesia/acn-store/releases/download/com.acnesia.partyhub-v1.3.3/On-joue-a-quoi-1.3.3.apk",
-      "asset_name": "On-joue-a-quoi-1.3.3.apk",
+      "size_bytes": 49168433,
+      "sha256": "3c1ba55e508c795db5b312a481312cb6aee7c0eeeb249bf0ae42d42bcaa07b6a",
+      "download_url": "https://github.com/acnesia/acn-store/releases/download/com.acnesia.partyhub-v1.4.0/On-joue-a-quoi-1.4.0.apk",
+      "asset_name": "On-joue-a-quoi-1.4.0.apk",
       "icon_url": "https://raw.githubusercontent.com/acnesia/acn-store/main/icons/com.acnesia.partyhub.png",
       "screenshots": [
         "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acnesia.partyhub_1.png",
         "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acnesia.partyhub_2.png"
       ],
-      "changelog": "• Photo Roulette — Maintenir pour voir le média en grand : reste appuyé (et glisse ton doigt librement) pour figer le chrono et afficher le média en plein écran chez tout le monde.\n• Photo Roulette — Dès que tu relâches, retour sur « La photo appartient à… » avec un décompte de 6 secondes (ou bouton « Round suivant » pour le chef).\n• Sécurité onDisconnect & arrière-plan pour éviter tout blocage de pause.",
+      "changelog": "• Serveur média VPS dédié & HTTPS (apiphoto.mybluebird.fr) : photos et vidéos jusqu'à 200 Mo avec streaming fluide (HTTP Range 206) et nettoyage automatique. Firebase est désormais réservé uniquement à la connexion et à la création de compte.\n• Photo Roulette — Correction du bug plein écran à 0s : la photo agrandie se ferme proprement à la fin du chrono (avec chrono en direct dans l'en-tête plein écran).\n• Photo Roulette — Correction du blocage de fin de partie sur « La photo appartient à… » : transition fiable vers le podium/résultats avec filet de sécurité hôte.\n• Serveur unifié : pont Firebase Auth → VPS, centre de notifications, votes de salon et suppression auto des médias en fin de partie.",
       "featured": true,
       "updated_at": "2026-12-28"
     },

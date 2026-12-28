@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-28T13:23:28Z",
+  "generated_at": "2026-12-28T14:11:52Z",
   "apps": [
     {
       "id": "com.acnesia.partyhub",
@@ -9,19 +9,19 @@
       "category": "Jeux",
       "tagline": "10 jeux de soirée dans une seule app",
       "description": "Le hub ultime pour vos soirées : Action ou Vérité, Photo Roulette, Imposteur, La Bombe, Je n'ai jamais, Tu préfères, Qui de nous, 7 Secondes, Mots Interdits et Cercle des Rois. 4 thèmes (dont Noir OLED), liste d'amis, notifications, salons avec vote et cartes perso.",
-      "version_name": "1.4.0",
-      "version_code": 8,
+      "version_name": "1.4.3",
+      "version_code": 11,
       "min_sdk": 24,
-      "size_bytes": 49168433,
-      "sha256": "3c1ba55e508c795db5b312a481312cb6aee7c0eeeb249bf0ae42d42bcaa07b6a",
-      "download_url": "https://github.com/acnesia/acn-store/releases/download/com.acnesia.partyhub-v1.4.0/On-joue-a-quoi-1.4.0.apk",
-      "asset_name": "On-joue-a-quoi-1.4.0.apk",
+      "size_bytes": 49186461,
+      "sha256": "232e98163ea23af8e6fe659fc0a811baf8ae8131924d2e3cd4ae2a06f05fa628",
+      "download_url": "https://github.com/acnesia/acn-store/releases/download/com.acnesia.partyhub-v1.4.3/On-joue-a-quoi-1.4.3.apk",
+      "asset_name": "On-joue-a-quoi-1.4.3.apk",
       "icon_url": "https://raw.githubusercontent.com/acnesia/acn-store/main/icons/com.acnesia.partyhub.png",
       "screenshots": [
         "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acnesia.partyhub_1.png",
         "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acnesia.partyhub_2.png"
       ],
-      "changelog": "• Serveur média VPS dédié & HTTPS (apiphoto.mybluebird.fr) : photos et vidéos jusqu'à 200 Mo avec streaming fluide (HTTP Range 206) et nettoyage automatique. Firebase est désormais réservé uniquement à la connexion et à la création de compte.\n• Photo Roulette — Correction du bug plein écran à 0s : la photo agrandie se ferme proprement à la fin du chrono (avec chrono en direct dans l'en-tête plein écran).\n• Photo Roulette — Correction du blocage de fin de partie sur « La photo appartient à… » : transition fiable vers le podium/résultats avec filet de sécurité hôte.\n• Serveur unifié : pont Firebase Auth → VPS, centre de notifications, votes de salon et suppression auto des médias en fin de partie.",
+      "changelog": "• Photo Roulette — Découpe vidéo locale sans perte (module natif Android) : les vidéos longues/4K sont coupées directement sur ton téléphone en extrait aléatoire de 12s avant envoi.\n• Photo Roulette — Envoi prioritaire & rapide (3 photos en parallèle, plus petites d'abord) et lancement instantané dès 5 médias prêts (la suite continue en arrière-plan).\n• Photo Roulette — Modes Famille (12s, ×1), Ados (11s, ×1,25, bluff +25, défis) et Adulte 18+ (9s, ×1,5, bluff +50, gages) vraiment différents, modifiables en direct dans le salon.\n• Photo Roulette — Invitations 1 clic depuis le salon (fausse erreur permission denied corrigée), pseudo pré-rempli depuis le compte Hub et correction de la désynchro entre téléphones.\n• Photo Roulette — Correction de la disparition d'image à la désélection dans « Vos médias » et vrai tirage aléatoire persistant sur les 16 périodes de la galerie.",
       "featured": true,
       "updated_at": "2026-12-28"
     },

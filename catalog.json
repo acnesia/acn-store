@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-28T15:10:01Z",
+  "generated_at": "2026-12-28T17:01:04Z",
   "apps": [
     {
       "id": "com.acnesia.partyhub",
@@ -579,24 +579,24 @@
       "name": "MyMusic",
       "developer": "ACN Development",
       "category": "Multimédia",
-      "tagline": "Vos titres en audio seul, même hors ligne",
-      "description": "Écoutez vos fichiers en entier et sans abonnement sur Android et Windows. Associez un titre du catalogue ou un lien YouTube à votre propre fichier audio ou vidéo. Le lien sert à retrouver ce fichier et ne télécharge pas la bande-son de YouTube. Pour écouter hors ligne, téléchargez vos fichiers sur chaque appareil. Le cloud dispose de 1 Go par compte et accepte jusqu’à 200 Mo par fichier. Version Windows sur https://mymusic.mybluebird.fr/",
-      "version_name": "3.10.0",
-      "version_code": 31000,
-      "min_sdk": 23,
-      "size_bytes": 3828000,
-      "sha256": "1f77ea145bd4ab73045d41f6b9e2c015b783386052b5864d997519b2a091092c",
-      "download_url": "https://github.com/acnesia/acn-store/releases/download/com.acn.mymusic.personal-v3.10.0/MyMusic-3.10.0.apk",
-      "asset_name": "MyMusic-3.10.0.apk",
+      "tagline": "Streaming musical sans pub, synchro Firebase et hors-ligne",
+      "description": "Écoutez vos morceaux en entier et sans pub sur Android et Windows. Connectez-vous avec Google ou e-mail via Firebase pour synchroniser vos playlists, favoris et statistiques et télécharger hors-ligne. Aucune clé API requise. Version Windows sur https://mymusic.mybluebird.fr/",
+      "version_name": "1.0.0",
+      "version_code": 31001,
+      "min_sdk": 22,
+      "size_bytes": 3942158,
+      "sha256": "ef06213f7aa363fe500ca409e0dd25bb371e2135077091934f60e8821616c29a",
+      "download_url": "https://github.com/acnesia/acn-store/releases/download/com.acn.mymusic.personal-v1.0.0/MyMusic-1.0.0.apk",
+      "asset_name": "MyMusic-1.0.0.apk",
       "icon_url": "https://raw.githubusercontent.com/acnesia/acn-store/main/icons/com.acn.mymusic.personal.png",
       "screenshots": [
         "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acn.mymusic.personal_1.png",
         "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acn.mymusic.personal_2.png",
         "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acn.mymusic.personal_3.png"
       ],
-      "changelog": "• Les extraits automatiques de 30 secondes sont supprimés.\n• Associez vos fichiers à un titre ou à un lien pour les retrouver sur vos appareils.\n• Le même lien retrouve votre fichier téléchargé hors ligne.\n• Les playlists passent les titres sans fichier associé en mode audio seul.",
+      "changelog": "• Nouvelle base 1.0.0 (code 31001 pour mise à jour automatique depuis 3.10.0).\n• Connexion Firebase (Google en 1 clic ou e-mail / mot de passe).\n• Synchronisation cloud Firestore temps réel entre PC et Android.\n• Mode sans compte pour écouter en ligne (sans sauvegarde ni téléchargement).\n• Fonctionne sans clé API YouTube.",
       "featured": false,
-      "updated_at": "2026-12-27"
+      "updated_at": "2026-12-28"
     }
   ]
 }

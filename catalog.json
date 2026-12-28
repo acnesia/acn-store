@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-28T17:13:11Z",
+  "generated_at": "2026-12-28T17:23:38Z",
   "apps": [
     {
       "id": "com.acnesia.partyhub",
@@ -582,10 +582,10 @@
       "tagline": "Streaming musical sans pub, synchro Firebase et hors-ligne",
       "description": "Écoutez vos morceaux en entier et sans pub sur Android et Windows. Connectez-vous avec Google ou e-mail via Firebase pour synchroniser vos playlists, favoris et statistiques et télécharger hors-ligne. Aucune clé API requise. Version Windows sur https://mymusic.mybluebird.fr/",
       "version_name": "1.0.0",
-      "version_code": 31002,
+      "version_code": 31003,
       "min_sdk": 22,
-      "size_bytes": 3942024,
-      "sha256": "aefc0a9b066153c64e43c630a89a314e885da4bc47db4bc1e3bbbbca88464be2",
+      "size_bytes": 3942846,
+      "sha256": "22b174c64428c5e7c172398e0b771b852394ea53f0255d97de17e2fc62a39926",
       "download_url": "https://github.com/acnesia/acn-store/releases/download/com.acn.mymusic.personal-v1.0.0/MyMusic-1.0.0.apk",
       "asset_name": "MyMusic-1.0.0.apk",
       "icon_url": "https://raw.githubusercontent.com/acnesia/acn-store/main/icons/com.acn.mymusic.personal.png",
@@ -594,7 +594,27 @@
         "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acn.mymusic.personal_2.png",
         "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acn.mymusic.personal_3.png"
       ],
-      "changelog": "• Nouvelle base 1.0.0 (code 31002) avec mises à jour sur le VPS officiel.\n• Barre de navigation noire corrigée sur Android 15+/HyperOS.\n• Aucune donnée de l’ancienne version importée automatiquement.\n• Connexion Firebase (Google en 1 clic ou e-mail / mot de passe) et synchro cloud.\n• Mode sans compte pour écouter en ligne (sans sauvegarde ni téléchargement).",
+      "changelog": "• Nouvelle base 1.0.0 (code 31003) avec synchro temps réel PC ↔ Android corrigée.\n• Support en direct des campagnes Wrapped depuis le panel admin.\n• Mises à jour pointées sur le VPS officiel et barre de navigation noire (HyperOS).\n• Connexion Firebase (Google ou e-mail) et mode sans compte.",
+      "featured": false,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "id": "com.acn.adminauth",
+      "name": "ACN Auth",
+      "developer": "ACN Development",
+      "category": "Outils",
+      "tagline": "Mots de passe admin rotatifs toutes les 10 minutes",
+      "description": "Application d’authentification admin ACN : génère automatiquement des mots de passe uniques toutes les 10 minutes (HMAC-SHA256) pour tous vos panels admin (MyMusic, ACN Store, Hors-Piste, Pterodactyl). Strictement verrouillée sur le compte Google propriétaire.",
+      "version_name": "1.0.0",
+      "version_code": 1,
+      "min_sdk": 22,
+      "size_bytes": 3644992,
+      "sha256": "68d5d93b57920e2876c2a9522e675a54b0608493347a9b736c486f143ae3dbca",
+      "download_url": "https://github.com/acnesia/acn-store/releases/download/com.acn.adminauth-v1.0.0/ACN-Auth-1.0.0.apk",
+      "asset_name": "ACN-Auth-1.0.0.apk",
+      "icon_url": "https://raw.githubusercontent.com/acnesia/acn-store/main/icons/com.acn.adminauth.png",
+      "screenshots": [],
+      "changelog": "• Première version : mots de passe admin rotatifs toutes les 10 min (HMAC-SHA256).\n• Verrouillage strict sur le compte Google propriétaire.\n• Synchronisation temps réel Firestore + copie 1 clic + anti-capture (FLAG_SECURE).",
       "featured": false,
       "updated_at": "2026-12-28"
     }

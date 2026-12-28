@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-28T14:11:52Z",
+  "generated_at": "2026-12-28T15:10:01Z",
   "apps": [
     {
       "id": "com.acnesia.partyhub",
@@ -402,21 +402,21 @@
       "category": "Outils",
       "tagline": "Le store des apps ACN",
       "description": "Installez et mettez à jour toutes les applications ACN Development en un seul endroit, avec vérification d'intégrité de chaque fichier.",
-      "version_name": "2.4.1",
-      "version_code": 8,
+      "version_name": "3.0.0",
+      "version_code": 9,
       "min_sdk": 26,
-      "size_bytes": 13479917,
-      "sha256": "306cd206fc6be0c43cc2e156b39c654de09adbadf9a94e25a5faec893e268aa1",
-      "download_url": "https://github.com/acnesia/acn-store/releases/download/com.acn.store-v2.4.1/ACN-Store-2.4.1.apk",
-      "asset_name": "ACN-Store-2.4.1.apk",
+      "size_bytes": 12376280,
+      "sha256": "8bb2240fd02f26526c9faeb891af770c716edd925c0ab6fcf141c186de9226be",
+      "download_url": "https://github.com/acnesia/acn-store/releases/download/com.acn.store-v3.0.0/ACN-Store-3.0.0.apk",
+      "asset_name": "ACN-Store-3.0.0.apk",
       "icon_url": "https://raw.githubusercontent.com/acnesia/acn-store/main/icons/com.acn.store.png",
       "screenshots": [
         "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acn.store_1.png",
         "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acn.store_2.png"
       ],
-      "changelog": "• Téléchargement direct et mise à jour de l'ACN Store depuis l'application elle-même\n• Réinstallation et forçage de mise à jour accessibles à tout moment\n• Nouvel onglet Retours & Bugs connecté au backend Hors-Piste",
+      "changelog": "• Refonte graphique complète Obsidian Midnight & Émeraude (mode sombre et mode clair)\n• Nouvel accueil avec bandeau de statut, carrousel À la une, Nouveautés et filtres par catégorie\n• Fiches détaillées sublimées avec visionneuse plein écran des captures d'écran\n• Onglets Jeux & Applis avec sous-catégories et tri rapide\n• Paramètres enrichis (pseudo et ID d'appareil) et télémétrie temps réel",
       "featured": false,
-      "updated_at": "2026-11-08"
+      "updated_at": "2026-12-28"
     },
     {
       "id": "com.acnesia.storystudio",

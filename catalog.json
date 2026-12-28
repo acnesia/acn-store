@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-28T17:01:04Z",
+  "generated_at": "2026-12-28T17:13:11Z",
   "apps": [
     {
       "id": "com.acnesia.partyhub",
@@ -582,10 +582,10 @@
       "tagline": "Streaming musical sans pub, synchro Firebase et hors-ligne",
       "description": "Écoutez vos morceaux en entier et sans pub sur Android et Windows. Connectez-vous avec Google ou e-mail via Firebase pour synchroniser vos playlists, favoris et statistiques et télécharger hors-ligne. Aucune clé API requise. Version Windows sur https://mymusic.mybluebird.fr/",
       "version_name": "1.0.0",
-      "version_code": 31001,
+      "version_code": 31002,
       "min_sdk": 22,
-      "size_bytes": 3942158,
-      "sha256": "ef06213f7aa363fe500ca409e0dd25bb371e2135077091934f60e8821616c29a",
+      "size_bytes": 3942024,
+      "sha256": "aefc0a9b066153c64e43c630a89a314e885da4bc47db4bc1e3bbbbca88464be2",
       "download_url": "https://github.com/acnesia/acn-store/releases/download/com.acn.mymusic.personal-v1.0.0/MyMusic-1.0.0.apk",
       "asset_name": "MyMusic-1.0.0.apk",
       "icon_url": "https://raw.githubusercontent.com/acnesia/acn-store/main/icons/com.acn.mymusic.personal.png",
@@ -594,7 +594,7 @@
         "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acn.mymusic.personal_2.png",
         "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acn.mymusic.personal_3.png"
       ],
-      "changelog": "• Nouvelle base 1.0.0 (code 31001 pour mise à jour automatique depuis 3.10.0).\n• Connexion Firebase (Google en 1 clic ou e-mail / mot de passe).\n• Synchronisation cloud Firestore temps réel entre PC et Android.\n• Mode sans compte pour écouter en ligne (sans sauvegarde ni téléchargement).\n• Fonctionne sans clé API YouTube.",
+      "changelog": "• Nouvelle base 1.0.0 (code 31002) avec mises à jour sur le VPS officiel.\n• Barre de navigation noire corrigée sur Android 15+/HyperOS.\n• Aucune donnée de l’ancienne version importée automatiquement.\n• Connexion Firebase (Google en 1 clic ou e-mail / mot de passe) et synchro cloud.\n• Mode sans compte pour écouter en ligne (sans sauvegarde ni téléchargement).",
       "featured": false,
       "updated_at": "2026-12-28"
     }

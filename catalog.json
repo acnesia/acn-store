@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-27T13:28:12Z",
+  "generated_at": "2026-12-28T10:41:57Z",
   "apps": [
     {
       "id": "com.acnesia.partyhub",
@@ -8,22 +8,22 @@
       "developer": "ACN Development",
       "category": "Jeux",
       "tagline": "10 jeux de soirée dans une seule app",
-      "description": "Le hub de soirée ultime : Action ou Vérité, Photo Roulette (interface refaite + aléatoire 100 % galerie sans doublons), Je n'ai jamais, Tu préfères, Qui de nous, La Bombe, Imposteur, 7 Secondes, Mots Interdits et Le Cercle des Rois. Tous avec modes Famille, Ados & Adulte, Boutique de Pouvoirs, compte global Google/Email via Firebase, amis, invitations, cartes perso et stats unifiées.",
-      "version_name": "1.1.0",
-      "version_code": 2,
+      "description": "Le hub ultime pour vos soirées : Action ou Vérité, Photo Roulette, Imposteur, La Bombe, Je n'ai jamais, Tu préfères, Qui de nous, 7 Secondes, Mots Interdits et Cercle des Rois. Compte global, liste d'amis, salons en ligne, cartes personnalisées et classement.",
+      "version_name": "1.2.0",
+      "version_code": 3,
       "min_sdk": 24,
-      "size_bytes": 49117981,
-      "sha256": "49f4bd182fa5c784d4684e76ca34c6a67df4ddf4f01d22786ee9315d20b04c69",
-      "download_url": "https://github.com/acnesia/acn-store/releases/download/com.acnesia.partyhub-v1.1.0/On-joue-a-quoi-1.1.0.apk",
-      "asset_name": "On-joue-a-quoi-1.1.0.apk",
+      "size_bytes": 49132449,
+      "sha256": "faa0037e171c9af26bde3f70ae033fb27589c4d1d7ea65f4a79ba20c27c23393",
+      "download_url": "https://github.com/acnesia/acn-store/releases/download/com.acnesia.partyhub-v1.2.0/On-joue-a-quoi-1.2.0.apk",
+      "asset_name": "On-joue-a-quoi-1.2.0.apk",
       "icon_url": "https://raw.githubusercontent.com/acnesia/acn-store/main/icons/com.acnesia.partyhub.png",
       "screenshots": [
         "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acnesia.partyhub_1.png",
         "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acnesia.partyhub_2.png"
       ],
-      "changelog": "• v1.1.0 : Connexion ultra simple (bouton Connexion sur l'accueil, Profil & En ligne)\n• Connexion & inscription Google native via Firebase Auth + compte Email/Mot de passe\n• Synchronisation temps réel Firebase pour amis, invitations, salons multi-jeux, cartes perso et classement (même compte que Photo Roulette)\n• Correction de la sauvegarde des cartes perso et messages d'erreur clairs en français",
+      "changelog": "• Nouvel onglet Amis directement dans la barre de navigation avec badge en temps réel pour les demandes reçues.\n• Carte de partage du code ami, ajout rapide par code ou pseudo et liste d'amis avec indicateur de présence en ligne.\n• Gestion des demandes envoyées avec possibilité d'annuler.\n• Recherche d'amis et filtre En ligne dans la gestion complète.\n• Nouvelle fiche ami au tap avec comparaison des statistiques (points, victoires, parties) et invitation rapide en salon.",
       "featured": true,
-      "updated_at": "2026-12-27"
+      "updated_at": "2026-12-28"
     },
     {
       "id": "com.voltpulse.battery",

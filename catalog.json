@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-28T17:48:19Z",
+  "generated_at": "2026-12-29T08:20:07Z",
   "apps": [
     {
       "id": "com.acnesia.partyhub",
@@ -581,22 +581,22 @@
       "category": "Multimédia",
       "tagline": "Streaming musical sans pub, synchro Firebase et hors-ligne",
       "description": "Écoutez vos morceaux en entier et sans pub sur Android et Windows. Connectez-vous avec Google ou e-mail via Firebase pour synchroniser vos playlists, favoris et statistiques et télécharger hors-ligne. Aucune clé API requise. Version Windows sur https://mymusic.mybluebird.fr/",
-      "version_name": "1.0.0",
-      "version_code": 31003,
+      "version_name": "1.1.0",
+      "version_code": 31004,
       "min_sdk": 22,
-      "size_bytes": 3942846,
-      "sha256": "22b174c64428c5e7c172398e0b771b852394ea53f0255d97de17e2fc62a39926",
-      "download_url": "https://github.com/acnesia/acn-store/releases/download/com.acn.mymusic.personal-v1.0.0/MyMusic-1.0.0.apk",
-      "asset_name": "MyMusic-1.0.0.apk",
+      "size_bytes": 3945348,
+      "sha256": "e7b6736fc2357e1c97973b66f7f98fc678c8ecc90275400ea5f0f05bd7e4febd",
+      "download_url": "https://github.com/acnesia/acn-store/releases/download/com.acn.mymusic.personal-v1.1.0/MyMusic-1.1.0.apk",
+      "asset_name": "MyMusic-1.1.0.apk",
       "icon_url": "https://raw.githubusercontent.com/acnesia/acn-store/main/icons/com.acn.mymusic.personal.png",
       "screenshots": [
         "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acn.mymusic.personal_1.png",
         "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acn.mymusic.personal_2.png",
         "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acn.mymusic.personal_3.png"
       ],
-      "changelog": "• Nouvelle base 1.0.0 (code 31003) avec synchro temps réel PC ↔ Android corrigée.\n• Support en direct des campagnes Wrapped depuis le panel admin.\n• Mises à jour pointées sur le VPS officiel et barre de navigation noire (HyperOS).\n• Connexion Firebase (Google ou e-mail) et mode sans compte.",
+      "changelog": "• Qualité sonore améliorée : Opus 48 kHz par défaut avec repli automatique AAC.\n• Anti-saturation sur l’égaliseur (preamp auto + limiteur doux).\n• Normalisation du volume automatique entre les morceaux (réglable dans Paramètres audio).\n• Crossfade equal-power sans creux de volume, lecture plus stable et réverbe Slowed + Reverb plus nette.",
       "featured": false,
-      "updated_at": "2026-12-28"
+      "updated_at": "2026-12-29"
     },
     {
       "id": "com.acn.adminauth",

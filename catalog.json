@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-30T12:34:31Z",
+  "generated_at": "2026-12-30T12:37:56Z",
   "apps": [
     {
       "id": "com.acnesia.partyhub",
@@ -617,6 +617,29 @@
       "changelog": "• Rotation accélérée : les mots de passe changent désormais toutes les 3 minutes (au lieu de 10 min) pour bloquer le brute-force.\n• Verrouillage strict sur le compte Google propriétaire.\n• Synchronisation temps réel Firestore + copie 1 clic + anti-capture (FLAG_SECURE).",
       "featured": false,
       "updated_at": "2026-12-28"
+    },
+    {
+      "id": "fr.carnet.vallee",
+      "name": "Le Carnet de la Vallée",
+      "developer": "ACN Development",
+      "category": "Jeux",
+      "tagline": "Ta progression dans Disney Dreamlight Valley, même hors connexion",
+      "description": "Retrouve les recettes, consulte les cartes et suis tes amitiés, tes collections et tes tâches du jour. Ta progression reste sur ton appareil. Pour changer de téléphone, copie ta sauvegarde JSON depuis les paramètres et conserve-la en lieu sûr. Guide non officiel, indépendant de Disney et Gameloft.",
+      "version_name": "22.0.1",
+      "version_code": 23,
+      "min_sdk": 26,
+      "size_bytes": 11284882,
+      "sha256": "8c331944e0a89fad2cf24e3b17bbf3218a7f5f8370212fbaec5b304ad138c57e",
+      "download_url": "https://github.com/acnesia/acn-store/releases/download/fr.carnet.vallee-v22.0.1/Carnet-Vallee-v22.0.1.apk",
+      "asset_name": "Carnet-Vallee-v22.0.1.apk",
+      "icon_url": "https://raw.githubusercontent.com/acnesia/acn-store/main/icons/fr.carnet.vallee.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/fr.carnet.vallee_1.png",
+        "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/fr.carnet.vallee_2.png"
+      ],
+      "changelog": "Les illustrations sont disponibles hors connexion. Les menus restent accessibles sur Android 15. Le carnet contrôle les liens externes et vérifie les sauvegardes avant leur importation.",
+      "featured": false,
+      "updated_at": "2026-12-30"
     }
   ]
 }

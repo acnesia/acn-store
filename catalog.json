@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-30T18:58:52Z",
+  "generated_at": "2026-12-30T19:49:52Z",
   "apps": [
     {
       "id": "com.acnesia.partyhub",
@@ -9,19 +9,19 @@
       "category": "Jeux",
       "tagline": "24 jeux de soirée, cartes 3D, Hitster & Blind Test dans une seule app",
       "description": "Le hub ultime pour vos soirées (24 jeux, en solo/local et Multi VPS) : 2 jeux de cartes en 3D Three.js (Le Trou du Cul 3D, Le Menteur 3D avec Bots IA), 7 jeux inspirés de YouTubeurs (Mytho ou Vérité ?, Chaud ou Froid, Top 10 Secret, Le Dico du Bluff, Même Cerveau, Le Tribunal Express, Les Enchères Folles), Hitster (frise chronologique avec vrais extraits 30s & années réelles iTunes), La Pyramide + Le Bus 3D, Le 8 Américain 3D, Loup-Garou Express, Blind Test 30s, Action ou Vérité, Photo Roulette, Imposteur, La Bombe, Je n'ai jamais, Tu préfères, Qui de nous, 7 Secondes, Mots Interdits et Cercle des Rois. Avec 4 thèmes, liste d'amis, notifications FCM et cartes perso.",
-      "version_name": "1.10.2",
-      "version_code": 30,
+      "version_name": "1.10.3",
+      "version_code": 31,
       "min_sdk": 24,
-      "size_bytes": 55889298,
-      "sha256": "2dace24fa84dd53b77cee4f57388e770b2da237c40a969287a0af3695edb58d8",
-      "download_url": "https://github.com/acnesia/acn-store/releases/download/com.acnesia.partyhub-v1.10.2/On-joue-a-quoi-1.10.2.apk",
-      "asset_name": "On-joue-a-quoi-1.10.2.apk",
+      "size_bytes": 55910390,
+      "sha256": "5c8e60ebeba47fd950c3d647658c016326de766fa35618fd70cdd387e13f533f",
+      "download_url": "https://github.com/acnesia/acn-store/releases/download/com.acnesia.partyhub-v1.10.3/On-joue-a-quoi-1.10.3.apk",
+      "asset_name": "On-joue-a-quoi-1.10.3.apk",
       "icon_url": "https://raw.githubusercontent.com/acnesia/acn-store/main/icons/com.acnesia.partyhub.png",
       "screenshots": [
         "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acnesia.partyhub_1.png",
         "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acnesia.partyhub_2.png"
       ],
-      "changelog": "Défis photo : précisent désormais qu'il ne s'agit pas que de la galerie mais aussi de Snapchat / Memories, BeReal, messages… Gages Adultes (18+) : refonte complète avec 20 vrais défis de soirée adulte plus osés et drôles (alternatives shots/gorgées).",
+      "changelog": "Mise à jour de contenu et ajustements divers.",
       "featured": true,
       "updated_at": "2026-12-30"
     },

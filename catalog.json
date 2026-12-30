@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-30T12:55:01Z",
+  "generated_at": "2026-12-30T13:14:10Z",
   "apps": [
     {
       "id": "com.acnesia.partyhub",
@@ -9,19 +9,19 @@
       "category": "Jeux",
       "tagline": "10 jeux de soirée dans une seule app",
       "description": "Le hub ultime pour vos soirées : Action ou Vérité, Photo Roulette, Imposteur, La Bombe, Je n'ai jamais, Tu préfères, Qui de nous, 7 Secondes, Mots Interdits et Cercle des Rois. 4 thèmes (dont Noir OLED), liste d'amis, notifications, salons avec vote et cartes perso.",
-      "version_name": "1.5.5",
-      "version_code": 17,
+      "version_name": "1.6.0",
+      "version_code": 18,
       "min_sdk": 24,
-      "size_bytes": 50077480,
-      "sha256": "71c14f5bdc83839918adf57f227b5075558534d265557e78780e283a4f003aac",
-      "download_url": "https://github.com/acnesia/acn-store/releases/download/com.acnesia.partyhub-v1.5.5/On-joue-a-quoi-1.5.5.apk",
-      "asset_name": "On-joue-a-quoi-1.5.5.apk",
+      "size_bytes": 50841937,
+      "sha256": "4d66b49446e7d459a41069acb19263476b748a4482738d0924b17b0be17aac2a",
+      "download_url": "https://github.com/acnesia/acn-store/releases/download/com.acnesia.partyhub-v1.6.0/On-joue-a-quoi-1.6.0.apk",
+      "asset_name": "On-joue-a-quoi-1.6.0.apk",
       "icon_url": "https://raw.githubusercontent.com/acnesia/acn-store/main/icons/com.acnesia.partyhub.png",
       "screenshots": [
         "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acnesia.partyhub_1.png",
         "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acnesia.partyhub_2.png"
       ],
-      "changelog": "• Mode Local (1 tél.) et En ligne (Multi VPS) sur les 8 mini-jeux avec code salon, invitations d'amis en 1 clic et votes/mots secrets par téléphone.\n• Action ou Vérité — Multijoueur en ligne connecté directement au serveur VPS (sans adresse IP manuelle) et invitations amis en 1 clic.\n• Photo Roulette — Découpe vidéo locale renforcée (extraits 10s sans perte) et synchronisation vidéo corrigée entre téléphones.\n• Notifications push FCM stables même application fermée et annonces en direct.\n• Bannissement strict côté application et maintenance séparée Site / Application.",
+      "changelog": "9 nouveaux jeux (19 au total !) dont 2 jeux de cartes en 3D Three.js (Le Trou du Cul 3D et Le Menteur 3D avec Bots IA & Multi VPS) + 7 jeux inspirés de YouTubeurs français (Mytho ou Vérité ?, Chaud ou Froid, Top 10 Secret, Le Dico du Bluff, Même Cerveau, Le Tribunal Express, Les Enchères Folles). Correctif majeur du timeout multijoueur d'Action ou Vérité et grosse optimisation batterie/CPU/GPU (3 passes : rendu 3D à la demande, fin des boucles 60 FPS en veille, polling réseau allégé et correctifs natifs Android).",
       "featured": true,
       "updated_at": "2026-12-30"
     },

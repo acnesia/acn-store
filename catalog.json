@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-30T18:24:47Z",
+  "generated_at": "2026-12-30T18:29:44Z",
   "apps": [
     {
       "id": "com.acnesia.partyhub",
@@ -9,19 +9,19 @@
       "category": "Jeux",
       "tagline": "24 jeux de soirée, cartes 3D, Hitster & Blind Test dans une seule app",
       "description": "Le hub ultime pour vos soirées (24 jeux, en solo/local et Multi VPS) : 2 jeux de cartes en 3D Three.js (Le Trou du Cul 3D, Le Menteur 3D avec Bots IA), 7 jeux inspirés de YouTubeurs (Mytho ou Vérité ?, Chaud ou Froid, Top 10 Secret, Le Dico du Bluff, Même Cerveau, Le Tribunal Express, Les Enchères Folles), Hitster (frise chronologique avec vrais extraits 30s & années réelles iTunes), La Pyramide + Le Bus 3D, Le 8 Américain 3D, Loup-Garou Express, Blind Test 30s, Action ou Vérité, Photo Roulette, Imposteur, La Bombe, Je n'ai jamais, Tu préfères, Qui de nous, 7 Secondes, Mots Interdits et Cercle des Rois. Avec 4 thèmes, liste d'amis, notifications FCM et cartes perso.",
-      "version_name": "1.10.0",
-      "version_code": 28,
+      "version_name": "1.10.1",
+      "version_code": 29,
       "min_sdk": 24,
-      "size_bytes": 55886358,
-      "sha256": "e8477f5f6efacd09728de595761d06dcb1ef9cc32d11d8372fb969ac13130a05",
-      "download_url": "https://github.com/acnesia/acn-store/releases/download/com.acnesia.partyhub-v1.10.0/On-joue-a-quoi-1.10.0.apk",
-      "asset_name": "On-joue-a-quoi-1.10.0.apk",
+      "size_bytes": 55887962,
+      "sha256": "05424b355a85af99251622973dcf5088cf01a07dc425bd68dc02a76bc6ee3ae8",
+      "download_url": "https://github.com/acnesia/acn-store/releases/download/com.acnesia.partyhub-v1.10.1/On-joue-a-quoi-1.10.1.apk",
+      "asset_name": "On-joue-a-quoi-1.10.1.apk",
       "icon_url": "https://raw.githubusercontent.com/acnesia/acn-store/main/icons/com.acnesia.partyhub.png",
       "screenshots": [
         "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acnesia.partyhub_1.png",
         "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acnesia.partyhub_2.png"
       ],
-      "changelog": "Loup-Garou Express (refonte 3D) : nouveaux personnages médiévaux avec transformation en Loup-Garou la nuit, jouable à 3 joueurs (test : Loup, Voyante, Sorcière + bouton 3j), map agrandie, maisons avec intérieurs 3D (au lieu de fermer les yeux), lanternes éloignées + vue par la fenêtre dézoomée (30s), et attaque au corps-à-corps (<= 2,2 m). Blind Test 30s : playlists massivement étoffées (Années 2000-2010 : 55 artistes, nouvelle playlist Années 2010-2019 : 40 artistes), max 1 titre par artiste et historique anti-répétition.",
+      "changelog": "Hitster : correction définitive du bug de double/triple son en fond (registre audio global, plus aucune musique bloquée en arrière-plan). Ajout des défis/gages adaptés au niveau choisi (Famille, Ado, Adulte) lorsqu'un joueur se trompe de créneau ou rate un vol. Inclut toutes les nouveautés v1.10.0 (Loup-Garou 3D avec intérieurs, vue fenêtre 30s, 3 joueurs & Blind Test diversifié).",
       "featured": true,
       "updated_at": "2026-12-30"
     },

@@ -1,6 +1,6 @@
 {
     "schema":  1,
-    "generated_at":  "2026-12-30T13:13:54Z",
+    "generated_at":  "2026-12-30T13:50:30Z",
     "apps":  [
                  {
                      "id":  "com.acnesia.partyhub",
@@ -9,19 +9,19 @@
                      "category":  "Jeux",
                      "tagline":  "19 jeux de soirée \u0026 cartes 3D dans une seule app",
                      "description":  "Le hub ultime pour vos soirées (19 jeux, Local \u0026 Multi VPS) : 2 jeux de cartes en 3D Three.js (Le Trou du Cul 3D, Le Menteur 3D avec Bots IA), 7 jeux inspirés de YouTubeurs (Mytho ou Vérité ?, Chaud ou Froid, Top 10 Secret, Le Dico du Bluff, Même Cerveau, Le Tribunal Express, Les Enchères Folles), plus Action ou Vérité, Photo Roulette, Imposteur, La Bombe, Je n\u0027ai jamais, Tu préfères, Qui de nous, 7 Secondes, Mots Interdits et Cercle des Rois. 4 thèmes (dont Noir OLED), liste d\u0027amis, notifications FCM et cartes perso.",
-                     "version_name":  "1.6.0",
-                     "version_code":  18,
+                     "version_name":  "1.6.2",
+                     "version_code":  20,
                      "min_sdk":  24,
-                     "size_bytes":  50841937,
-                     "sha256":  "4d66b49446e7d459a41069acb19263476b748a4482738d0924b17b0be17aac2a",
-                     "download_url":  "https://github.com/acnesia/acn-store/releases/download/com.acnesia.partyhub-v1.6.0/On-joue-a-quoi-1.6.0.apk",
-                     "asset_name":  "On-joue-a-quoi-1.6.0.apk",
+                     "size_bytes":  50843717,
+                     "sha256":  "f5d4edac52cbcbf3d18b500fd38467f6bcb52bb3db36ab5c4d999a24829e5107",
+                     "download_url":  "https://github.com/acnesia/acn-store/releases/download/com.acnesia.partyhub-v1.6.2/On-joue-a-quoi-1.6.2.apk",
+                     "asset_name":  "On-joue-a-quoi-1.6.2.apk",
                      "icon_url":  "https://raw.githubusercontent.com/acnesia/acn-store/main/icons/com.acnesia.partyhub.png",
                      "screenshots":  [
                                          "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acnesia.partyhub_1.png",
                                          "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acnesia.partyhub_2.png"
                                      ],
-                     "changelog":  "9 nouveaux jeux (19 au total !) dont 2 jeux de cartes en 3D Three.js (Le Trou du Cul 3D et Le Menteur 3D avec Bots IA \u0026 Multi VPS) + 7 jeux inspirés de YouTubeurs français (Mytho ou Vérité ?, Chaud ou Froid, Top 10 Secret, Le Dico du Bluff, Même Cerveau, Le Tribunal Express, Les Enchères Folles). Correctif majeur du timeout multijoueur d\u0027Action ou Vérité et grosse optimisation batterie/CPU/GPU (3 passes : rendu 3D à la demande, fin des boucles 60 FPS en veille, polling réseau allégé et correctifs natifs Android).",
+                     "changelog":  "Invitations push FCM même app fermée ou en arrière-plan pour tous les jeux (Action ou Vérité, Photo Roulette, les 17 mini-jeux & jeux 3D, et salons Hub) : appuyer sur la notification ouvre directement le bon salon. Correctif définitif du transport error (isolation des sockets Socket.IO forceNew: true + auto-retry sur Créer et Rejoindre dans Action ou Vérité), plus tous les 19 jeux et optimisations batterie de la 1.6.0.",
                      "featured":  true,
                      "updated_at":  "2026-12-30"
                  },

@@ -1,6 +1,6 @@
 {
     "schema":  1,
-    "generated_at":  "2026-12-30T14:21:16Z",
+    "generated_at":  "2026-12-30T14:55:59Z",
     "apps":  [
                  {
                      "id":  "com.acnesia.partyhub",
@@ -9,19 +9,19 @@
                      "category":  "Jeux",
                      "tagline":  "19 jeux de soirée \u0026 cartes 3D dans une seule app",
                      "description":  "Le hub ultime pour vos soirées (19 jeux, Local \u0026 Multi VPS) : 2 jeux de cartes en 3D Three.js (Le Trou du Cul 3D, Le Menteur 3D avec Bots IA), 7 jeux inspirés de YouTubeurs (Mytho ou Vérité ?, Chaud ou Froid, Top 10 Secret, Le Dico du Bluff, Même Cerveau, Le Tribunal Express, Les Enchères Folles), plus Action ou Vérité, Photo Roulette, Imposteur, La Bombe, Je n\u0027ai jamais, Tu préfères, Qui de nous, 7 Secondes, Mots Interdits et Cercle des Rois. 4 thèmes (dont Noir OLED), liste d\u0027amis, notifications FCM et cartes perso.",
-                     "version_name":  "1.6.3",
-                     "version_code":  21,
+                     "version_name":  "1.6.4",
+                     "version_code":  22,
                      "min_sdk":  24,
-                     "size_bytes":  50888489,
-                     "sha256":  "e37ced490130b9a40d2a9bdb9f046f06d6e031b141886c6b18cddf184f242f54",
-                     "download_url":  "https://github.com/acnesia/acn-store/releases/download/com.acnesia.partyhub-v1.6.3/On-joue-a-quoi-1.6.3.apk",
-                     "asset_name":  "On-joue-a-quoi-1.6.3.apk",
+                     "size_bytes":  50935973,
+                     "sha256":  "492e1df91dd7aecca006e85cb0036851f9f9050f4914f3730f9b8e3a427e2cab",
+                     "download_url":  "https://github.com/acnesia/acn-store/releases/download/com.acnesia.partyhub-v1.6.4/On-joue-a-quoi-1.6.4.apk",
+                     "asset_name":  "On-joue-a-quoi-1.6.4.apk",
                      "icon_url":  "https://raw.githubusercontent.com/acnesia/acn-store/main/icons/com.acnesia.partyhub.png",
                      "screenshots":  [
                                          "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acnesia.partyhub_1.png",
                                          "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acnesia.partyhub_2.png"
                                      ],
-                     "changelog":  "Tutoriels interactifs sur 17 jeux (auto à la 1ʳᵉ visite + bouton ? Tuto), refonte complète de Chaud ou Froid (3 thèmes concrets + cible claire X/100), chrono 20s synchronisé + 3 sujets au choix et texte libre dans Mytho ou Vérité ?, fusion/séparation manuelle des groupes dans Même Cerveau, interface de procès clarifiée + chrono synchronisé dans Le Tribunal Express, et refonte complète des decks Adulte 18+ (Tribunal, Enchères Folles, Anecdotes).",
+                     "changelog":  "Éditeur Mes cartes boosté (3 onglets : Perso / De base / Amis) : modifie toutes les cartes perso et de base, désactive/réinitialise, insère des variables dynamiques ({JOUEUR}, {JOUEUR_2}, {CIBLE}, {GORGEES}, {TEMPS}, {OBJET}) et importe en 1 clic les cartes de tes amis (ou via code PH1:...). Vote des non-hôtes dans Même Cerveau, vote du thème à la majorité dans Chaud ou Froid, alertes de départ + joueur manquant sur les 17 jeux, et bannières d\u0027invitation auto-fermées après 5 s.",
                      "featured":  true,
                      "updated_at":  "2026-12-30"
                  },

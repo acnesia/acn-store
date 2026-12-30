@@ -1,27 +1,27 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-30T18:05:00Z",
+  "generated_at": "2026-12-30T18:12:53Z",
   "apps": [
     {
       "id": "com.acnesia.partyhub",
       "name": "On joue à quoi ?",
       "developer": "ACN Development",
       "category": "Jeux",
-      "tagline": "23 jeux de soirée, cartes 3D & Blind Test dans une seule app",
-      "description": "Le hub ultime pour vos soirées (23 jeux, en solo/local et Multi VPS) : 2 jeux de cartes en 3D Three.js (Le Trou du Cul 3D, Le Menteur 3D avec Bots IA), 7 jeux inspirés de YouTubeurs (Mytho ou Vérité ?, Chaud ou Froid, Top 10 Secret, Le Dico du Bluff, Même Cerveau, Le Tribunal Express, Les Enchères Folles), La Pyramide + Le Bus 3D, Le 8 Américain 3D, Loup-Garou Express, Blind Test 30s, Action ou Vérité, Photo Roulette, Imposteur, La Bombe, Je n'ai jamais, Tu préfères, Qui de nous, 7 Secondes, Mots Interdits et Cercle des Rois. Avec 4 thèmes, liste d'amis, notifications FCM et cartes perso.",
-      "version_name": "1.8.0",
-      "version_code": 26,
+      "tagline": "24 jeux de soirée, cartes 3D, Hitster & Blind Test dans une seule app",
+      "description": "Le hub ultime pour vos soirées (24 jeux, en solo/local et Multi VPS) : 2 jeux de cartes en 3D Three.js (Le Trou du Cul 3D, Le Menteur 3D avec Bots IA), 7 jeux inspirés de YouTubeurs (Mytho ou Vérité ?, Chaud ou Froid, Top 10 Secret, Le Dico du Bluff, Même Cerveau, Le Tribunal Express, Les Enchères Folles), Hitster (frise chronologique avec vrais extraits 30s & années réelles iTunes), La Pyramide + Le Bus 3D, Le 8 Américain 3D, Loup-Garou Express, Blind Test 30s, Action ou Vérité, Photo Roulette, Imposteur, La Bombe, Je n'ai jamais, Tu préfères, Qui de nous, 7 Secondes, Mots Interdits et Cercle des Rois. Avec 4 thèmes, liste d'amis, notifications FCM et cartes perso.",
+      "version_name": "1.9.0",
+      "version_code": 27,
       "min_sdk": 24,
-      "size_bytes": 55797234,
-      "sha256": "e46eef1511061211096c3be3ddfd35a3be92e61f3964189d84d5175d61ec6742",
-      "download_url": "https://github.com/acnesia/acn-store/releases/download/com.acnesia.partyhub-v1.8.0/On-joue-a-quoi-1.8.0.apk",
-      "asset_name": "On-joue-a-quoi-1.8.0.apk",
+      "size_bytes": 55856350,
+      "sha256": "77aebf596a1e36e807b82c761ce06e11ccd0a93f3eefdb53e3cdb435828ff844",
+      "download_url": "https://github.com/acnesia/acn-store/releases/download/com.acnesia.partyhub-v1.9.0/On-joue-a-quoi-1.9.0.apk",
+      "asset_name": "On-joue-a-quoi-1.9.0.apk",
       "icon_url": "https://raw.githubusercontent.com/acnesia/acn-store/main/icons/com.acnesia.partyhub.png",
       "screenshots": [
         "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acnesia.partyhub_1.png",
         "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acnesia.partyhub_2.png"
       ],
-      "changelog": "Loup-Garou Express repensé en vrai village 3D façon Among Us (Three.js) : N maisons pour N joueurs, feu de camp central, joystick virtuel / tap-to-walk, brouillard de nuit + lanterne, tâches interactives, indices de présence à l'aube et actions directes en 3D (DÉVORER, INSPECTER, POTIONS). Barre de recherche des 23 jeux dans le Hub, 4 nouveaux logos illustrés (Loup-Garou, Tribunal Express, Chaud ou Froid, La Bombe), et règle « même valeur autorisée » (ex : 9 sur 9) dans Le Trou du Cul 3D.",
+      "changelog": "Nouveau jeu Hitster (24 jeux au total !) : vrais extraits 30s & années réelles (iTunes), frise chronologique, vol de cartes avec jetons et échange 3 jetons = +1 carte. Le Trou du Cul 3D : 2 versions avec bouton de bascule (Classique vs Stricte — même valeur interdite, impossible de finir sur un 2 / dernière carte 2 = Trou du Cul automatique). Clavier virtuel : correction globale sur toute l'application pour que les champs de saisie (nom de joueur, recherche, chat, cartes perso...) remontent au-dessus du clavier Android. Blind Test 30s conservé tel quel.",
       "featured": true,
       "updated_at": "2026-12-30"
     },

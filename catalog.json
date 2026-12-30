@@ -1,6 +1,6 @@
 {
     "schema":  1,
-    "generated_at":  "2026-12-30T15:12:39Z",
+    "generated_at":  "2026-12-30T15:24:39Z",
     "apps":  [
                  {
                      "id":  "com.acnesia.partyhub",
@@ -9,19 +9,19 @@
                      "category":  "Jeux",
                      "tagline":  "19 jeux de soirée \u0026 cartes 3D dans une seule app",
                      "description":  "Le hub ultime pour vos soirées (19 jeux, Local \u0026 Multi VPS) : 2 jeux de cartes en 3D Three.js (Le Trou du Cul 3D, Le Menteur 3D avec Bots IA), 7 jeux inspirés de YouTubeurs (Mytho ou Vérité ?, Chaud ou Froid, Top 10 Secret, Le Dico du Bluff, Même Cerveau, Le Tribunal Express, Les Enchères Folles), plus Action ou Vérité, Photo Roulette, Imposteur, La Bombe, Je n\u0027ai jamais, Tu préfères, Qui de nous, 7 Secondes, Mots Interdits et Cercle des Rois. 4 thèmes (dont Noir OLED), liste d\u0027amis, notifications FCM et cartes perso.",
-                     "version_name":  "1.6.5",
-                     "version_code":  23,
+                     "version_name":  "1.6.6",
+                     "version_code":  24,
                      "min_sdk":  24,
-                     "size_bytes":  51005837,
-                     "sha256":  "c5add5537aa1f6a1719438d7f7db2302ccf0e67e8600ed82ac50de8decbf6f96",
-                     "download_url":  "https://github.com/acnesia/acn-store/releases/download/com.acnesia.partyhub-v1.6.5/On-joue-a-quoi-1.6.5.apk",
-                     "asset_name":  "On-joue-a-quoi-1.6.5.apk",
+                     "size_bytes":  51009541,
+                     "sha256":  "b35ec556bb4d4e2ffde663303769c8b0783ea02f8eba62b87f66a79492cc4286",
+                     "download_url":  "https://github.com/acnesia/acn-store/releases/download/com.acnesia.partyhub-v1.6.6/On-joue-a-quoi-1.6.6.apk",
+                     "asset_name":  "On-joue-a-quoi-1.6.6.apk",
                      "icon_url":  "https://raw.githubusercontent.com/acnesia/acn-store/main/icons/com.acnesia.partyhub.png",
                      "screenshots":  [
                                          "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acnesia.partyhub_1.png",
                                          "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acnesia.partyhub_2.png"
                                      ],
-                     "changelog":  "Jeux de cartes 3D Three.js repensés en vrai plein écran (Le Trou du Cul 3D \u0026 Le Menteur 3D) : table 3D edge-to-edge, main du joueur en vraie 3D devant toi (éventail 1 ou 2 rangs), sélection directe par Raycaster (la carte se lève et s\u0027illumine en or) et bulle de notification/infos live en haut à droite. Paramètres « Gage si on refuse » détaillés (Boire / Photo / Gage expliqués), bouton Remettre par défaut sur les 19 jeux et éditeur interactif Voir / Modifier les gages.",
+                     "changelog":  "Refonte visuelle \u0026 ergonomie des jeux de cartes 3D Three.js (Le Trou du Cul 3D \u0026 Le Menteur 3D) : éclairage cinéma ACESFilmic sans éblouissement, feutre émeraude profond, cartes ivoire mates avec contour sombre net, 2 rangs parfaitement alignés au-dessus des boutons (zéro carte coupée ni cachée), et sélection 3D précise par renderOrder avec contour doré.",
                      "featured":  true,
                      "updated_at":  "2026-12-30"
                  },

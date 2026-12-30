@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-30T12:20:18Z",
+  "generated_at": "2026-12-30T12:32:00Z",
   "apps": [
     {
       "id": "com.acnesia.partyhub",
@@ -9,21 +9,21 @@
       "category": "Jeux",
       "tagline": "10 jeux de soirée dans une seule app",
       "description": "Le hub ultime pour vos soirées : Action ou Vérité, Photo Roulette, Imposteur, La Bombe, Je n'ai jamais, Tu préfères, Qui de nous, 7 Secondes, Mots Interdits et Cercle des Rois. 4 thèmes (dont Noir OLED), liste d'amis, notifications, salons avec vote et cartes perso.",
-      "version_name": "1.4.3",
-      "version_code": 11,
+      "version_name": "1.5.5",
+      "version_code": 17,
       "min_sdk": 24,
-      "size_bytes": 49186461,
-      "sha256": "232e98163ea23af8e6fe659fc0a811baf8ae8131924d2e3cd4ae2a06f05fa628",
-      "download_url": "https://github.com/acnesia/acn-store/releases/download/com.acnesia.partyhub-v1.4.3/On-joue-a-quoi-1.4.3.apk",
-      "asset_name": "On-joue-a-quoi-1.4.3.apk",
+      "size_bytes": 50077480,
+      "sha256": "71c14f5bdc83839918adf57f227b5075558534d265557e78780e283a4f003aac",
+      "download_url": "https://github.com/acnesia/acn-store/releases/download/com.acnesia.partyhub-v1.5.5/On-joue-a-quoi-1.5.5.apk",
+      "asset_name": "On-joue-a-quoi-1.5.5.apk",
       "icon_url": "https://raw.githubusercontent.com/acnesia/acn-store/main/icons/com.acnesia.partyhub.png",
       "screenshots": [
         "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acnesia.partyhub_1.png",
         "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acnesia.partyhub_2.png"
       ],
-      "changelog": "• Photo Roulette — Découpe vidéo locale sans perte (module natif Android) : les vidéos longues/4K sont coupées directement sur ton téléphone en extrait aléatoire de 12s avant envoi.\n• Photo Roulette — Envoi prioritaire & rapide (3 photos en parallèle, plus petites d'abord) et lancement instantané dès 5 médias prêts (la suite continue en arrière-plan).\n• Photo Roulette — Modes Famille (12s, ×1), Ados (11s, ×1,25, bluff +25, défis) et Adulte 18+ (9s, ×1,5, bluff +50, gages) vraiment différents, modifiables en direct dans le salon.\n• Photo Roulette — Invitations 1 clic depuis le salon (fausse erreur permission denied corrigée), pseudo pré-rempli depuis le compte Hub et correction de la désynchro entre téléphones.\n• Photo Roulette — Correction de la disparition d'image à la désélection dans « Vos médias » et vrai tirage aléatoire persistant sur les 16 périodes de la galerie.",
+      "changelog": "• Mode Local (1 tél.) et En ligne (Multi VPS) sur les 8 mini-jeux avec code salon, invitations d'amis en 1 clic et votes/mots secrets par téléphone.\n• Action ou Vérité — Multijoueur en ligne connecté directement au serveur VPS (sans adresse IP manuelle) et invitations amis en 1 clic.\n• Photo Roulette — Découpe vidéo locale renforcée (extraits 10s sans perte) et synchronisation vidéo corrigée entre téléphones.\n• Notifications push FCM stables même application fermée et annonces en direct.\n• Bannissement strict côté application et maintenance séparée Site / Application.",
       "featured": true,
-      "updated_at": "2026-12-28"
+      "updated_at": "2026-12-30"
     },
     {
       "id": "com.voltpulse.battery",

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-30T12:37:56Z",
+  "generated_at": "2026-12-30T12:55:01Z",
   "apps": [
     {
       "id": "com.acnesia.partyhub",
@@ -402,19 +402,19 @@
       "category": "Outils",
       "tagline": "Le store des apps ACN",
       "description": "Installez et mettez à jour toutes les applications ACN Development en un seul endroit, avec vérification d'intégrité de chaque fichier.",
-      "version_name": "3.0.3",
-      "version_code": 12,
+      "version_name": "3.1.0",
+      "version_code": 13,
       "min_sdk": 26,
-      "size_bytes": 12386140,
-      "sha256": "feb127953abcc9719f54e72077a27e1fb2575e5767ee44c364c32abc0ff397f6",
-      "download_url": "https://github.com/acnesia/acn-store/releases/download/com.acn.store-v3.0.3/ACN-Store-3.0.3.apk",
-      "asset_name": "ACN-Store-3.0.3.apk",
+      "size_bytes": 13631314,
+      "sha256": "5f520465441884b25ab3051d4028be48bf8386c229b9c11664b488ca6dc92b89",
+      "download_url": "https://github.com/acnesia/acn-store/releases/download/com.acn.store-v3.1.0/ACN-Store-3.1.0.apk",
+      "asset_name": "ACN-Store-3.1.0.apk",
       "icon_url": "https://raw.githubusercontent.com/acnesia/acn-store/main/icons/com.acn.store.png",
       "screenshots": [
         "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acn.store_1.png",
         "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acn.store_2.png"
       ],
-      "changelog": "• Nouveau logo App Store moderne (grille 2×2 émeraude/teal + tuile de téléchargement blanche)\n• Mise à jour des icônes Android, de l'en-tête in-app et du catalogue",
+      "changelog": "Nouvelle icône, accueil plus compact, logos hors ligne et aperçus complets dans les fiches.",
       "featured": false,
       "updated_at": "2026-12-30"
     },
@@ -432,8 +432,10 @@
       "sha256": "e9b0995f4ffd20f1368858d5858dfcd1c399f537b4fc52ef17a4970fc3b6250d",
       "download_url": "https://github.com/acnesia/acn-store/releases/download/com.acnesia.storystudio-v0.1.1/Story-Studio-0.1.1.apk",
       "asset_name": "Story-Studio-0.1.1.apk",
-      "icon_url": null,
-      "screenshots": [],
+      "icon_url": "https://raw.githubusercontent.com/acnesia/acn-store/main/icons/com.acnesia.storystudio.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acnesia.storystudio_intro.png"
+      ],
       "changelog": "Correctifs de stabilité, import photo simple et multiple, tests de lancement.",
       "featured": false,
       "updated_at": "2026-12-04"
@@ -503,7 +505,9 @@
       "download_url": "https://github.com/acnesia/styleverse/releases/download/styleverse-v0.1.0/StyleVerse-0.1.0.apk",
       "asset_name": "StyleVerse-0.1.0.apk",
       "icon_url": "https://raw.githubusercontent.com/acnesia/acn-store/main/icons/com.acnesia.styleverse.png",
-      "screenshots": [],
+      "screenshots": [
+        "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acnesia.styleverse_intro.png"
+      ],
       "changelog": "Première version : dressing local, recommandations par règles et fournisseurs IA configurables, looks enregistrés, collage PNG, sauvegarde/restauration ZIP.",
       "featured": false,
       "updated_at": "2026-12-07"
@@ -523,7 +527,9 @@
       "download_url": "https://github.com/acnesia/acn-store/releases/download/com.acnesia.mesnotes-v1.0.0/Mes-Notes-1.0.0.apk",
       "asset_name": "Mes-Notes-1.0.0.apk",
       "icon_url": "https://raw.githubusercontent.com/acnesia/acn-store/main/icons/com.acnesia.mesnotes.png",
-      "screenshots": [],
+      "screenshots": [
+        "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acnesia.mesnotes_intro.png"
+      ],
       "changelog": "Première version : création, modification et suppression de notes.",
       "featured": false,
       "updated_at": "2026-12-09"
@@ -569,7 +575,9 @@
       "download_url": "https://github.com/acnesia/acn-store/releases/download/fr.duo.studio-v2.0.1/DUO-v2.0.1.apk",
       "asset_name": "DUO-v2.0.1.apk",
       "icon_url": "https://raw.githubusercontent.com/acnesia/acn-store/main/icons/fr.duo.studio.png",
-      "screenshots": [],
+      "screenshots": [
+        "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/fr.duo.studio_intro.png"
+      ],
       "changelog": "• Synchronisation réelle des applications : quand tu forces/proposes un Focus ou crées une mission pour ton partenaire, la liste affiche ses vraies applications installées (et lui voit les tiennes).\n• Détection garantie de l'Appareil photo (ACTION_IMAGE_CAPTURE) même si l'icône est masquée.\n• Bouton Actualiser directement dans le sélecteur d'applications.",
       "featured": true,
       "updated_at": "2026-12-26"
@@ -613,7 +621,9 @@
       "download_url": "https://github.com/acnesia/acn-store/releases/download/com.acn.adminauth-v1.1.0/ACN-Auth-1.1.0.apk",
       "asset_name": "ACN-Auth-1.1.0.apk",
       "icon_url": "https://raw.githubusercontent.com/acnesia/acn-store/main/icons/com.acn.adminauth.png",
-      "screenshots": [],
+      "screenshots": [
+        "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acn.adminauth_intro.png"
+      ],
       "changelog": "• Rotation accélérée : les mots de passe changent désormais toutes les 3 minutes (au lieu de 10 min) pour bloquer le brute-force.\n• Verrouillage strict sur le compte Google propriétaire.\n• Synchronisation temps réel Firestore + copie 1 clic + anti-capture (FLAG_SECURE).",
       "featured": false,
       "updated_at": "2026-12-28"

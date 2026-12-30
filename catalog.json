@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-30T17:47:52Z",
+  "generated_at": "2026-12-30T18:05:00Z",
   "apps": [
     {
       "id": "com.acnesia.partyhub",
@@ -9,19 +9,19 @@
       "category": "Jeux",
       "tagline": "23 jeux de soirée, cartes 3D & Blind Test dans une seule app",
       "description": "Le hub ultime pour vos soirées (23 jeux, en solo/local et Multi VPS) : 2 jeux de cartes en 3D Three.js (Le Trou du Cul 3D, Le Menteur 3D avec Bots IA), 7 jeux inspirés de YouTubeurs (Mytho ou Vérité ?, Chaud ou Froid, Top 10 Secret, Le Dico du Bluff, Même Cerveau, Le Tribunal Express, Les Enchères Folles), La Pyramide + Le Bus 3D, Le 8 Américain 3D, Loup-Garou Express, Blind Test 30s, Action ou Vérité, Photo Roulette, Imposteur, La Bombe, Je n'ai jamais, Tu préfères, Qui de nous, 7 Secondes, Mots Interdits et Cercle des Rois. Avec 4 thèmes, liste d'amis, notifications FCM et cartes perso.",
-      "version_name": "1.7.0",
-      "version_code": 25,
+      "version_name": "1.8.0",
+      "version_code": 26,
       "min_sdk": 24,
-      "size_bytes": 51194773,
-      "sha256": "a2a55a544b0c230bef21245de628428ea0ba315b1d8d4b0fc0404794c0eefeb7",
-      "download_url": "https://github.com/acnesia/acn-store/releases/download/com.acnesia.partyhub-v1.7.0/On-joue-a-quoi-1.7.0.apk",
-      "asset_name": "On-joue-a-quoi-1.7.0.apk",
+      "size_bytes": 55797234,
+      "sha256": "e46eef1511061211096c3be3ddfd35a3be92e61f3964189d84d5175d61ec6742",
+      "download_url": "https://github.com/acnesia/acn-store/releases/download/com.acnesia.partyhub-v1.8.0/On-joue-a-quoi-1.8.0.apk",
+      "asset_name": "On-joue-a-quoi-1.8.0.apk",
       "icon_url": "https://raw.githubusercontent.com/acnesia/acn-store/main/icons/com.acnesia.partyhub.png",
       "screenshots": [
         "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acnesia.partyhub_1.png",
         "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acnesia.partyhub_2.png"
       ],
-      "changelog": "4 nouveaux jeux (23 au total !) : La Pyramide + Le Bus 3D (bluff & final du Bus en Three.js), Le 8 Américain 3D (Uno-like 52 cartes avec +2 empilables et bouton CARTE !), Loup-Garou Express (nuit silencieuse parallèle 20s, débat 60s, vote anonyme & Chasseur) et Blind Test 30s (vrais extraits musicaux de 30s, playlists FR/Pop/Rap/Disney ou recherche libre, QCM/Buzzer, jetons & pouvoirs 50/50, Indice, Double ×2).",
+      "changelog": "Loup-Garou Express repensé en vrai village 3D façon Among Us (Three.js) : N maisons pour N joueurs, feu de camp central, joystick virtuel / tap-to-walk, brouillard de nuit + lanterne, tâches interactives, indices de présence à l'aube et actions directes en 3D (DÉVORER, INSPECTER, POTIONS). Barre de recherche des 23 jeux dans le Hub, 4 nouveaux logos illustrés (Loup-Garou, Tribunal Express, Chaud ou Froid, La Bombe), et règle « même valeur autorisée » (ex : 9 sur 9) dans Le Trou du Cul 3D.",
       "featured": true,
       "updated_at": "2026-12-30"
     },

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-30T12:17:33Z",
+  "generated_at": "2026-12-30T12:19:42Z",
   "apps": [
     {
       "id": "com.acnesia.partyhub",
@@ -581,22 +581,22 @@
       "category": "Multimédia",
       "tagline": "Streaming musical sans pub, synchro Firebase et hors-ligne",
       "description": "Écoutez vos morceaux en entier et sans pub sur Android et Windows. Connectez-vous avec Google ou e-mail via Firebase pour synchroniser vos playlists, favoris et statistiques et télécharger hors-ligne. Aucune clé API requise. Version Windows sur https://mymusic.mybluebird.fr/",
-      "version_name": "1.1.0",
-      "version_code": 31004,
+      "version_name": "1.1.1",
+      "version_code": 31005,
       "min_sdk": 22,
-      "size_bytes": 3945348,
-      "sha256": "e7b6736fc2357e1c97973b66f7f98fc678c8ecc90275400ea5f0f05bd7e4febd",
-      "download_url": "https://github.com/acnesia/acn-store/releases/download/com.acn.mymusic.personal-v1.1.0/MyMusic-1.1.0.apk",
-      "asset_name": "MyMusic-1.1.0.apk",
+      "size_bytes": 3946073,
+      "sha256": "3be8b0715b0d03e1f31f818c09974b7459e643cb35faca040f1b9e7f9fd5e5c6",
+      "download_url": "https://github.com/acnesia/acn-store/releases/download/com.acn.mymusic.personal-v1.1.1/MyMusic-1.1.1.apk",
+      "asset_name": "MyMusic-1.1.1.apk",
       "icon_url": "https://raw.githubusercontent.com/acnesia/acn-store/main/icons/com.acn.mymusic.personal.png",
       "screenshots": [
         "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acn.mymusic.personal_1.png",
         "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acn.mymusic.personal_2.png",
         "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acn.mymusic.personal_3.png"
       ],
-      "changelog": "• Qualité sonore améliorée : Opus 48 kHz par défaut avec repli automatique AAC.\n• Anti-saturation sur l’égaliseur (preamp auto + limiteur doux).\n• Normalisation du volume automatique entre les morceaux (réglable dans Paramètres audio).\n• Crossfade equal-power sans creux de volume, lecture plus stable et réverbe Slowed + Reverb plus nette.",
+      "changelog": "• Limiteur transparent (-0.3 dBFS, knee 0) : dynamique et punch préservés sur les titres modernes.\n• Alignement natif AudioContext 48 kHz (Opus 251) avec repli automatique.\n• Priorité douce aux masters studio (- Topic / Official Audio) dans la recherche.\n• Nouveaux presets EQ équilibrés : Clarté, Pop et Acoustique.",
       "featured": false,
-      "updated_at": "2026-12-29"
+      "updated_at": "2026-12-30"
     },
     {
       "id": "com.acn.adminauth",

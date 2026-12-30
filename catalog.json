@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-29T08:20:07Z",
+  "generated_at": "2026-12-30T12:17:33Z",
   "apps": [
     {
       "id": "com.acnesia.partyhub",
@@ -402,21 +402,21 @@
       "category": "Outils",
       "tagline": "Le store des apps ACN",
       "description": "Installez et mettez à jour toutes les applications ACN Development en un seul endroit, avec vérification d'intégrité de chaque fichier.",
-      "version_name": "3.0.0",
-      "version_code": 9,
+      "version_name": "3.0.1",
+      "version_code": 10,
       "min_sdk": 26,
-      "size_bytes": 12376280,
-      "sha256": "8bb2240fd02f26526c9faeb891af770c716edd925c0ab6fcf141c186de9226be",
-      "download_url": "https://github.com/acnesia/acn-store/releases/download/com.acn.store-v3.0.0/ACN-Store-3.0.0.apk",
-      "asset_name": "ACN-Store-3.0.0.apk",
+      "size_bytes": 12619568,
+      "sha256": "263d073d6f3f396acd3ee6d34975dbe9d83caa8c7450ee2e80962756582d8a18",
+      "download_url": "https://github.com/acnesia/acn-store/releases/download/com.acn.store-v3.0.1/ACN-Store-3.0.1.apk",
+      "asset_name": "ACN-Store-3.0.1.apk",
       "icon_url": "https://raw.githubusercontent.com/acnesia/acn-store/main/icons/com.acn.store.png",
       "screenshots": [
         "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acn.store_1.png",
         "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acn.store_2.png"
       ],
-      "changelog": "• Refonte graphique complète Obsidian Midnight & Émeraude (mode sombre et mode clair)\n• Nouvel accueil avec bandeau de statut, carrousel À la une, Nouveautés et filtres par catégorie\n• Fiches détaillées sublimées avec visionneuse plein écran des captures d'écran\n• Onglets Jeux & Applis avec sous-catégories et tri rapide\n• Paramètres enrichis (pseudo et ID d'appareil) et télémétrie temps réel",
+      "changelog": "• Nouveau logo officiel haute définition (embleme « A » émeraude facetté sur fond Obsidian)\n• Mise à jour des icônes Android, du catalogue et de l'en-tête du store",
       "featured": false,
-      "updated_at": "2026-12-28"
+      "updated_at": "2026-12-30"
     },
     {
       "id": "com.acnesia.storystudio",

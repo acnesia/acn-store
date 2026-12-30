@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-30T12:19:42Z",
+  "generated_at": "2026-12-30T12:20:18Z",
   "apps": [
     {
       "id": "com.acnesia.partyhub",
@@ -402,19 +402,19 @@
       "category": "Outils",
       "tagline": "Le store des apps ACN",
       "description": "Installez et mettez à jour toutes les applications ACN Development en un seul endroit, avec vérification d'intégrité de chaque fichier.",
-      "version_name": "3.0.1",
-      "version_code": 10,
+      "version_name": "3.0.2",
+      "version_code": 11,
       "min_sdk": 26,
-      "size_bytes": 12619568,
-      "sha256": "263d073d6f3f396acd3ee6d34975dbe9d83caa8c7450ee2e80962756582d8a18",
-      "download_url": "https://github.com/acnesia/acn-store/releases/download/com.acn.store-v3.0.1/ACN-Store-3.0.1.apk",
-      "asset_name": "ACN-Store-3.0.1.apk",
+      "size_bytes": 12537108,
+      "sha256": "e9e1d408930d031d4022e823dc69896da40bb80322deaa7c65cd64e610966928",
+      "download_url": "https://github.com/acnesia/acn-store/releases/download/com.acn.store-v3.0.2/ACN-Store-3.0.2.apk",
+      "asset_name": "ACN-Store-3.0.2.apk",
       "icon_url": "https://raw.githubusercontent.com/acnesia/acn-store/main/icons/com.acn.store.png",
       "screenshots": [
         "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acn.store_1.png",
         "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acn.store_2.png"
       ],
-      "changelog": "• Nouveau logo officiel haute définition (embleme « A » émeraude facetté sur fond Obsidian)\n• Mise à jour des icônes Android, du catalogue et de l'en-tête du store",
+      "changelog": "• Nouveau logo plat et moderne (emblème géométrique « A » émeraude & blanc sur fond Obsidian mat)\n• Mise à jour des icônes Android, de l'en-tête in-app et du catalogue",
       "featured": false,
       "updated_at": "2026-12-30"
     },

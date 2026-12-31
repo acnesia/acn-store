@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-31T16:13:38Z",
+  "generated_at": "2026-12-31T16:32:46Z",
   "apps": [
     {
       "id": "com.acnesia.timecraft",
@@ -642,23 +642,23 @@
       "name": "Mission Secrète",
       "developer": "ACN Development",
       "category": "Jeux",
-      "tagline": "Trois missions. Une soirée pour passer inaperçu.",
-      "description": "Crée un salon pour 3 à 20 joueurs. Tes amis scannent le QR code sur le même Wi-Fi privé et jouent dans leur navigateur. Accomplis tes trois missions parmi 72, démasque les autres agents et découvre le classement final. Sans compte ni connexion Internet. Le téléphone hôte doit rester disponible.",
-      "changelog": "Première version avec salons par QR code, 72 missions, accusations, classement et revanche.",
+      "tagline": "152 missions secrètes en live. Soft, Action & Hard.",
+      "description": "Joue en multijoueur en temps réel avec tes amis (4G, 5G ou Wi-Fi) via lien ou QR code. Connecte-toi avec Google ou joue directement avec ton pseudo. Enchaîne les missions discrètes, action ou hard/spicy, dénonce ceux que tu grilles (−1 pt) et prends le contrôle de la partie grâce au Panel Admin de l’hôte. Mode Wi-Fi local inclus en secours.",
+      "changelog": "v2.0.0 : Multijoueur en ligne en temps réel (VPS + Firebase), Google Sign-In ou pseudo invité, 152 missions (Soft, Action, Hard/Spicy) avec cibles {X}, boucle infinie, dénonciations live, classement global et Panel Admin complet pour l’hôte.",
       "id": "com.acnesia.missionsecrete",
-      "version_name": "1.0.0",
-      "version_code": 1,
+      "version_name": "2.0.0",
+      "version_code": 2,
       "min_sdk": 26,
-      "size_bytes": 716665,
-      "sha256": "388d9e0cc9eed533dece098bb81db049e7458324c2c86a6e5205f1953fc03f7c",
-      "download_url": "https://github.com/acnesia/acn-store/releases/download/com.acnesia.missionsecrete-v1.0.0/Mission-Secrete-1.0.0.apk",
-      "asset_name": "Mission-Secrete-1.0.0.apk",
+      "size_bytes": 2270015,
+      "sha256": "5b0002bf1cf44c41aaecdebdfb5e77557ce072c6a480cb86d2f95918e346b3d7",
+      "download_url": "https://github.com/acnesia/acn-store/releases/download/com.acnesia.missionsecrete-v2.0.0/Mission-Secrete-2.0.0.apk",
+      "asset_name": "Mission-Secrete-2.0.0.apk",
       "icon_url": "https://raw.githubusercontent.com/acnesia/acn-store/main/icons/com.acnesia.missionsecrete.png",
       "screenshots": [
         "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acnesia.missionsecrete_1.png",
         "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acnesia.missionsecrete_2.png"
       ],
-      "featured": false,
+      "featured": true,
       "updated_at": "2026-12-31"
     }
   ]

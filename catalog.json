@@ -1,27 +1,27 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-31T10:22:42Z",
+  "generated_at": "2026-12-31T10:56:15Z",
   "apps": [
     {
       "id": "com.acnesia.partyhub",
       "name": "On joue à quoi ?",
       "developer": "ACN Development",
       "category": "Jeux",
-      "tagline": "24 jeux de soirée, cartes 3D, Hitster & Blind Test dans une seule app",
+      "tagline": "25 jeux de soirée, cartes 3D, Hitster, Blind Test & Time's Up dans une seule app",
       "description": "Le hub ultime pour vos soirées (24 jeux, en solo/local et Multi VPS) : 2 jeux de cartes en 3D Three.js (Le Trou du Cul 3D, Le Menteur 3D avec Bots IA), 7 jeux inspirés de YouTubeurs (Mytho ou Vérité ?, Chaud ou Froid, Top 10 Secret, Le Dico du Bluff, Même Cerveau, Le Tribunal Express, Les Enchères Folles), Hitster (frise chronologique avec vrais extraits 30s & années réelles iTunes), La Pyramide + Le Bus 3D, Le 8 Américain 3D, Loup-Garou Express, Blind Test 30s, Action ou Vérité, Photo Roulette, Imposteur, La Bombe, Je n'ai jamais, Tu préfères, Qui de nous, 7 Secondes, Mots Interdits et Cercle des Rois. Avec 4 thèmes, liste d'amis, notifications FCM et cartes perso.",
-      "version_name": "1.11.0",
-      "version_code": 36,
+      "version_name": "1.12.0",
+      "version_code": 37,
       "min_sdk": 24,
-      "size_bytes": 55961778,
-      "sha256": "60cc52151af9e62f486cf18426d4d4773a374ca77b0abceb455b5a714043f542",
-      "download_url": "https://github.com/acnesia/acn-store/releases/download/com.acnesia.partyhub-v1.11.0/On-joue-a-quoi-1.11.0.apk",
-      "asset_name": "On-joue-a-quoi-1.11.0.apk",
+      "size_bytes": 60910058,
+      "sha256": "587eaf4163173c810d70f3b7c5165cf4ed9cd7d1a088a1c96f799481c473fd70",
+      "download_url": "https://github.com/acnesia/acn-store/releases/download/com.acnesia.partyhub-v1.12.0/On-joue-a-quoi-1.12.0.apk",
+      "asset_name": "On-joue-a-quoi-1.12.0.apk",
       "icon_url": "https://raw.githubusercontent.com/acnesia/acn-store/main/icons/com.acnesia.partyhub.png",
       "screenshots": [
         "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acnesia.partyhub_1.png",
         "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acnesia.partyhub_2.png"
       ],
-      "changelog": "Esquive de gage (Boire / Photo) ajoutée dans les 22 autres jeux du Hub (Hitster, Blind Test, Loup-Garou, Qui de nous, Même Cerveau, Tribunal, Enchères, jeux 3D, etc.). En multijoueur, la photo ou les gorgées s'affichent automatiquement sur tous les téléphones du salon.",
+      "changelog": "Nouveau jeu Time's Up Express (25 jeux au total !), barre de navigation opaque, filtres rapides & favoris sur le Hub, grille Multi VPS dans l'onglet En ligne, 3 nouvelles illustrations comic (Hitster, Blind Test 30s, Pyramide 3D), stats d'esquive Boire/Photo, SFX et sélecteur d'intensité par défaut dans les Paramètres.",
       "featured": true,
       "updated_at": "2026-12-31"
     },

@@ -1,7 +1,27 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-31T10:56:15Z",
+  "generated_at": "2026-12-31T15:09:54Z",
   "apps": [
+    {
+      "id": "com.acnesia.timecraft",
+      "name": "Timecraft",
+      "developer": "ACN Development",
+      "category": "Jeux",
+      "tagline": "Bâtissez votre village à l’âge de pierre",
+      "description": "Installez votre camp, répartissez les tâches et guidez votre tribu au fil des saisons. Récoltez du bois, du silex et des baies, organisez la pêche et développez vos outils.\n\nPremière version Android, en test. Mode paysage, téléphone ARM64 avec textures ASTC. Touchez pour sélectionner. Utilisez deux doigts pour déplacer, tourner et zoomer. Sauvegardes locales.",
+      "featured": false,
+      "version_name": "2.1.0",
+      "version_code": 1,
+      "min_sdk": 26,
+      "size_bytes": 147134341,
+      "sha256": "7cb3c7711d68b226655d1e5fe62c1b337e77116922f0fe5713921daf97e0ea69",
+      "download_url": "https://github.com/acnesia/acn-store/releases/download/com.acnesia.timecraft-v2.1.0/Timecraft-2.1.0.apk",
+      "asset_name": "Timecraft-2.1.0.apk",
+      "icon_url": "https://raw.githubusercontent.com/acnesia/acn-store/main/icons/com.acnesia.timecraft.png",
+      "screenshots": [],
+      "changelog": "Première version Android en test. Commandes tactiles, rotation des bâtiments et sauvegarde au passage en arrière-plan.",
+      "updated_at": "2026-12-31"
+    },
     {
       "id": "com.acnesia.partyhub",
       "name": "On joue à quoi ?",

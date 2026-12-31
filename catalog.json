@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-31T20:45:45Z",
+  "generated_at": "2026-12-31T21:08:12Z",
   "apps": [
     {
       "id": "com.acnesia.timecraft",
@@ -644,15 +644,15 @@
       "category": "Jeux",
       "tagline": "270 missions, 7 packs, Défis Éclair, Jokers & Admin Web.",
       "description": "Multijoueur en temps réel (4G, 5G ou Wi-Fi) connecté à Firebase et au VPS. Connecte-toi avec Google ou joue directement avec ton pseudo. 270 missions variées (Soft, Action, Hard & Adulte 18+, Couple/Crush, Bar, Maison, Chaos/Extrême), défis directs entre joueurs pour un nombre de points défini, 20 Défis Éclair de 90s, 4 rôles secrets, 3 jokers, chat live, sondages, thèmes, écran discret, Panel Admin Hôte et Portail Super-Admin Web sécurisé.",
-      "changelog": "v3.1.0 : Refonte complète des défis 18+ / Adultes (Hard, Couple, Bar, Chaos) avec de vrais gages de soirée, et ajout des défis directs entre joueurs pour un nombre de points défini (1 à 20 pts) avec acceptation et validation en direct.",
+      "changelog": "v3.1.1 : Vote des joueurs sur les dénonciations (Ça compte / Ça compte pas à la majorité), refonte complète des défis 18+ / Adultes et défis directs entre joueurs avec points au choix.",
       "id": "com.acnesia.missionsecrete",
-      "version_name": "3.1.0",
-      "version_code": 4,
+      "version_name": "3.1.1",
+      "version_code": 5,
       "min_sdk": 26,
       "size_bytes": 2273799,
-      "sha256": "2e44cd414af470c81242b559fe51cbb7dab4a4d1bb2bc66dc654ebcc7f81e608",
-      "download_url": "https://github.com/acnesia/acn-store/releases/download/com.acnesia.missionsecrete-v3.1.0/Mission-Secrete-3.1.0.apk",
-      "asset_name": "Mission-Secrete-3.1.0.apk",
+      "sha256": "003ca9350254e8129a47e5435d4619232aa7faeb290f5c6f2075e6f0d914c3ee",
+      "download_url": "https://github.com/acnesia/acn-store/releases/download/com.acnesia.missionsecrete-v3.1.1/Mission-Secrete-3.1.1.apk",
+      "asset_name": "Mission-Secrete-3.1.1.apk",
       "icon_url": "https://raw.githubusercontent.com/acnesia/acn-store/main/icons/com.acnesia.missionsecrete.png",
       "screenshots": [
         "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acnesia.missionsecrete_1.png",

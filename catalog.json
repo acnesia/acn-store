@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-31T15:27:42Z",
+  "generated_at": "2026-12-31T15:37:04Z",
   "apps": [
     {
       "id": "com.acnesia.timecraft",
@@ -29,19 +29,19 @@
       "category": "Jeux",
       "tagline": "31 jeux de soirée, cartes 3D, Hitster, Flip 7 & Roue des Gages Custom",
       "description": "Le hub ultime pour vos soirées (24 jeux, en solo/local et Multi VPS) : 2 jeux de cartes en 3D Three.js (Le Trou du Cul 3D, Le Menteur 3D avec Bots IA), 7 jeux inspirés de YouTubeurs (Mytho ou Vérité ?, Chaud ou Froid, Top 10 Secret, Le Dico du Bluff, Même Cerveau, Le Tribunal Express, Les Enchères Folles), Hitster (frise chronologique avec vrais extraits 30s & années réelles iTunes), La Pyramide + Le Bus 3D, Le 8 Américain 3D, Loup-Garou Express, Blind Test 30s, Action ou Vérité, Photo Roulette, Imposteur, La Bombe, Je n'ai jamais, Tu préfères, Qui de nous, 7 Secondes, Mots Interdits et Cercle des Rois. Avec 4 thèmes, liste d'amis, notifications FCM et cartes perso.",
-      "version_name": "1.13.1",
-      "version_code": 39,
+      "version_name": "1.13.2",
+      "version_code": 40,
       "min_sdk": 24,
-      "size_bytes": 61252590,
-      "sha256": "4f19feb5016e2cdd4d1badd2d860515ce4d9dba9a478d7c598e11bcfbe020752",
-      "download_url": "https://github.com/acnesia/acn-store/releases/download/com.acnesia.partyhub-v1.13.1/On-joue-a-quoi-1.13.1.apk",
-      "asset_name": "On-joue-a-quoi-1.13.1.apk",
+      "size_bytes": 61252750,
+      "sha256": "bbdb2e75320ade3001e7fae4c34313f7d67143808e17927a4f3a723dc73cfc31",
+      "download_url": "https://github.com/acnesia/acn-store/releases/download/com.acnesia.partyhub-v1.13.2/On-joue-a-quoi-1.13.2.apk",
+      "asset_name": "On-joue-a-quoi-1.13.2.apk",
       "icon_url": "https://raw.githubusercontent.com/acnesia/acn-store/main/icons/com.acnesia.partyhub.png",
       "screenshots": [
         "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acnesia.partyhub_1.png",
         "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acnesia.partyhub_2.png"
       ],
-      "changelog": "Mode Custom déplacé en 4e mode principal à côté de Famille, Hot et Adulte (avec choix de la base des 3 gages suggérés). Les boutons d'esquive restent uniquement Boire et Photo en mode normal, et affichent Proposer & Lancer la Roue en mode Custom.",
+      "changelog": "Mode Custom 100 % propre et anonyme : plus aucun gage aléatoire affiché en mode Custom (les 31 jeux attendent la Roue des Gages avec 3 suggestions du niveau choisi + champ perso). Tranches anonymes (Gage #1, #2, ?) mélangées avant le spin et résultat affiché en Gage anonyme (Local & Multi).",
       "featured": true,
       "updated_at": "2026-12-31"
     },

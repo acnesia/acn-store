@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-31T21:08:12Z",
+  "generated_at": "2026-12-31T22:44:38Z",
   "apps": [
     {
       "id": "com.acnesia.timecraft",
@@ -29,19 +29,19 @@
       "category": "Jeux",
       "tagline": "31 jeux de soirée, cartes 3D, Hitster, Flip 7 & Roue des Gages Custom",
       "description": "Le hub ultime pour vos soirées (24 jeux, en solo/local et Multi VPS) : 2 jeux de cartes en 3D Three.js (Le Trou du Cul 3D, Le Menteur 3D avec Bots IA), 7 jeux inspirés de YouTubeurs (Mytho ou Vérité ?, Chaud ou Froid, Top 10 Secret, Le Dico du Bluff, Même Cerveau, Le Tribunal Express, Les Enchères Folles), Hitster (frise chronologique avec vrais extraits 30s & années réelles iTunes), La Pyramide + Le Bus 3D, Le 8 Américain 3D, Loup-Garou Express, Blind Test 30s, Action ou Vérité, Photo Roulette, Imposteur, La Bombe, Je n'ai jamais, Tu préfères, Qui de nous, 7 Secondes, Mots Interdits et Cercle des Rois. Avec 4 thèmes, liste d'amis, notifications FCM et cartes perso.",
-      "version_name": "1.14.1",
-      "version_code": 42,
+      "version_name": "1.15.0",
+      "version_code": 43,
       "min_sdk": 24,
-      "size_bytes": 61276550,
-      "sha256": "084ce27f39c0f1592c1ed17c70f6c71bd6347863f01e51c8244e71b06ac25077",
-      "download_url": "https://github.com/acnesia/acn-store/releases/download/com.acnesia.partyhub-v1.14.1/On-joue-a-quoi-1.14.1.apk",
-      "asset_name": "On-joue-a-quoi-1.14.1.apk",
+      "size_bytes": 56388506,
+      "sha256": "e6eb16b77ca41818c7f22c0c77d779c3d90ecbe6005c286b7796bcc0603a7fb8",
+      "download_url": "https://github.com/acnesia/acn-store/releases/download/com.acnesia.partyhub-v1.15.0/On-joue-a-quoi-1.15.0.apk",
+      "asset_name": "On-joue-a-quoi-1.15.0.apk",
       "icon_url": "https://raw.githubusercontent.com/acnesia/acn-store/main/icons/com.acnesia.partyhub.png",
       "screenshots": [
         "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acnesia.partyhub_1.png",
         "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acnesia.partyhub_2.png"
       ],
-      "changelog": "Fermeture automatique du salon quand l'hôte quitte : si l'hôte part ou perd la connexion, tous les autres joueurs reçoivent une alerte et sont automatiquement ramenés au menu (corrigé côté client et serveur).",
+      "changelog": "Maintien dans le salon & resynchronisation automatique (aucune exclusion au passage en arrière-plan), connexion Google/Email/serveur fiabilisée sur l'APK, et correction du changement de tour sur Action ou Vérité (fin de l'affichage de l'ancienne question).",
       "featured": true,
       "updated_at": "2026-12-31"
     },

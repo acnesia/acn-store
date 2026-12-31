@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-30T22:19:32Z",
+  "generated_at": "2026-12-31T10:22:42Z",
   "apps": [
     {
       "id": "com.acnesia.partyhub",
@@ -9,21 +9,21 @@
       "category": "Jeux",
       "tagline": "24 jeux de soirée, cartes 3D, Hitster & Blind Test dans une seule app",
       "description": "Le hub ultime pour vos soirées (24 jeux, en solo/local et Multi VPS) : 2 jeux de cartes en 3D Three.js (Le Trou du Cul 3D, Le Menteur 3D avec Bots IA), 7 jeux inspirés de YouTubeurs (Mytho ou Vérité ?, Chaud ou Froid, Top 10 Secret, Le Dico du Bluff, Même Cerveau, Le Tribunal Express, Les Enchères Folles), Hitster (frise chronologique avec vrais extraits 30s & années réelles iTunes), La Pyramide + Le Bus 3D, Le 8 Américain 3D, Loup-Garou Express, Blind Test 30s, Action ou Vérité, Photo Roulette, Imposteur, La Bombe, Je n'ai jamais, Tu préfères, Qui de nous, 7 Secondes, Mots Interdits et Cercle des Rois. Avec 4 thèmes, liste d'amis, notifications FCM et cartes perso.",
-      "version_name": "1.10.7",
-      "version_code": 35,
+      "version_name": "1.11.0",
+      "version_code": 36,
       "min_sdk": 24,
-      "size_bytes": 55949558,
-      "sha256": "c799fd39666bb84e26fff9f43d12de0241e8ba069aced259e3169645abc85d3d",
-      "download_url": "https://github.com/acnesia/acn-store/releases/download/com.acnesia.partyhub-v1.10.7/On-joue-a-quoi-1.10.7.apk",
-      "asset_name": "On-joue-a-quoi-1.10.7.apk",
+      "size_bytes": 55961778,
+      "sha256": "60cc52151af9e62f486cf18426d4d4773a374ca77b0abceb455b5a714043f542",
+      "download_url": "https://github.com/acnesia/acn-store/releases/download/com.acnesia.partyhub-v1.11.0/On-joue-a-quoi-1.11.0.apk",
+      "asset_name": "On-joue-a-quoi-1.11.0.apk",
       "icon_url": "https://raw.githubusercontent.com/acnesia/acn-store/main/icons/com.acnesia.partyhub.png",
       "screenshots": [
         "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acnesia.partyhub_1.png",
         "https://raw.githubusercontent.com/acnesia/acn-store/main/screenshots/com.acnesia.partyhub_2.png"
       ],
-      "changelog": "Mise à jour de contenu et ajustements divers.",
+      "changelog": "Esquive de gage (Boire / Photo) ajoutée dans les 22 autres jeux du Hub (Hitster, Blind Test, Loup-Garou, Qui de nous, Même Cerveau, Tribunal, Enchères, jeux 3D, etc.). En multijoueur, la photo ou les gorgées s'affichent automatiquement sur tous les téléphones du salon.",
       "featured": true,
-      "updated_at": "2026-12-30"
+      "updated_at": "2026-12-31"
     },
     {
       "id": "com.voltpulse.battery",
